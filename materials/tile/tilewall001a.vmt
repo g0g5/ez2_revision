@@ -1,0 +1,18 @@
+LightmappedGeneric
+{
+	"$basetexture" "Tile/tilewall001a"
+	"$surfaceprop" "tile"
+	"%keywords" "c17downtown,c17sewers"
+
+	"$bumpmap" "tile/tilewall001a_normal"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" .8
+	"$envmaptint" "[ .5 .5 .5]"
+
+	"$detail" "detail/bm_paint_detail_01"
+	"$detailblendfactor" "0.8"
+	"$detailscale" "8.52"
+	"$detailblendmode" "0"
+}

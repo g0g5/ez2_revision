@@ -1,0 +1,16 @@
+SDK_VertexLitGeneric
+{
+ $baseTexture "models\props_windows/glass-6"
+ $translucent 1
+ 
+ $envmap env_cubemap
+ $envmapsaturation "0.9"
+ $envmaptint "[1.0 1.0 1.0]"
+ $bumpmap "models\props_windows/glass-6_normal"
+ $normalmapalphaenvmapmask 1
+ 
+ $phong 1
+ $phongexponent 33
+ $phongboost "1.23"
+ $phongfresnelranges "[.7 12 31]"
+}

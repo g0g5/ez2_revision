@@ -1,0 +1,15 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmapAlphaBlend
+	"$alphatest" 1
+	"$basetexture" "decals/decal_metaldoor058a"
+	"$surfaceprop" "metal"
+	"$decal" 1
+	"$decalscale" 0.25
+	"%keywords" "door"
+
+	"$detail" "detail\dt_texture01"
+	"$detailscale" "24.0"
+	"$detailblendfactor" .8
+	"$detailblendmode" "0"
+}

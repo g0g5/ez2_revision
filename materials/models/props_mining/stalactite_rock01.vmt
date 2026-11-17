@@ -1,0 +1,5 @@
+"SDK_VertexLitGeneric"
+{
+	"$basetexture"	"Models/props_mining/stalactite_rock01"
+	"$surfaceprop"	"rock"
+}

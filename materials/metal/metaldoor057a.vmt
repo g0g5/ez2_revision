@@ -1,0 +1,11 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "Metal/metaldoor057a"
+	"surfaceprop" "metal"
+
+	"$detail" "detail\metal_detail_01"
+	"$detailscale" "4.283"
+	"$detailblendfactor" .8
+	"$detailblendmode" "0"
+}

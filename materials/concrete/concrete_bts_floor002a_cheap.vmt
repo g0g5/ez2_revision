@@ -1,0 +1,24 @@
+SDK_LightmappedGeneric
+{
+$basetexture "concrete\concrete_bts_floor002a_p2"
+$surfaceprop concrete
+"%keywords" portal
+"%noportal" 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}

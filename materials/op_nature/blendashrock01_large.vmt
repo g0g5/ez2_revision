@@ -1,0 +1,8 @@
+patch
+{
+	include materials\op_nature\blendashrock01.vmt
+	replace
+	{
+		$seamless_scale	0.00390625
+	}
+}

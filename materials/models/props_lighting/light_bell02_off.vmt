@@ -1,0 +1,8 @@
+SDK_VertexLitGeneric
+{
+	$basetexture models\props_lighting\light_bell02_off
+	$selfillum 0
+	$envmap env_cubemap
+	$envmaptint "[.75 .75 .75]"
+	$envmapmask models\props_lighting\light_bell02_mask
+}

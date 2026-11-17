@@ -1,0 +1,5 @@
+SDK_LightmappedGeneric
+{
+$baseTexture "wallpaper/green04"
+$surfaceprop plaster
+}

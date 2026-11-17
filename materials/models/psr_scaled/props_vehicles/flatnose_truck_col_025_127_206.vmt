@@ -1,0 +1,8 @@
+Patch
+	{
+	include materials/models/props_vehicles/flatnose_truck.vmt
+	"insert"
+		{
+		"$color2" "{25 127 206}"
+		}
+	}

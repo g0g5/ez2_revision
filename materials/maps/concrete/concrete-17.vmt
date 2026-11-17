@@ -1,0 +1,8 @@
+SDK_LightmappedGeneric
+{
+ $baseTexture "maps\concrete/concrete-17"
+ $surfaceprop concrete
+ $detail "detail/concrete-2"
+ $detailscale 4
+ $detailblendfactor 1
+}

@@ -1,0 +1,11 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture"		"glass/glasswindow055a"
+	"$envmap"		"env_cubemap"
+	"%keywords"		"c17industrial"
+	"$envmapmask"		"glass/glasswindow055a_mask"
+	"$envmapcontrast"		"1"
+	"$envmapsaturation"		"1"
+	"$envmaptint"		"[ .6 .6 .6]"
+	"$model"		"1"
+}

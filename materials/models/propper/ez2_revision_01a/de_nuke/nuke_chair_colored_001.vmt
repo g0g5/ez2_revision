@@ -1,0 +1,8 @@
+patch
+{
+	include materials\models\propper\ez2_revision_01a\de_nuke\nuke_chair_color.vmt
+	insert
+	{
+		$color2	"{123 98 72}"
+	}
+}

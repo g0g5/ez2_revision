@@ -1,0 +1,19 @@
+SDK_VertexLitGeneric
+{
+ "$model" "1"
+ "$baseTexture" "Models/Zombie_Fast_blue/headcrabsheet"
+ "$bumpmap" "Models/Zombie_Fast_blue/headcrabsheet_normal"
+ "$phong"     "1"
+ "$phongexponent"   "35"
+ "$phongboost"   "10"
+ "$phongfresnelranges"   "[.5 .8 1]"
+
+/*
+//disabled for now, sunlight areas wreaking havoc
+
+	//rimlight parameters
+	"$rimlight" "1"
+	"$rimlightexponent" "8"
+	"$rimlightboost" "2"
+*/
+}

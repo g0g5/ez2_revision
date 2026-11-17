@@ -1,0 +1,7 @@
+SDK_LightmappedGeneric
+{
+ $basetexture "maps/metro/trim02"
+ $surfaceprop concrete
+ "%keywords" tacint
+}
+

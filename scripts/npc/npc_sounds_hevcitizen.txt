@@ -1,0 +1,191 @@
+// HEV Sounds start here
+"HEV.administering_medical"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\MED_administering_medical.wav"
+}
+
+"HEV.automedic_on"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\MED_automedic_on.wav"
+}
+
+"HEV.insufficient_medical"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\MED_insufficient_medical.wav"
+}
+
+"HEV.sterilized_morphine"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HEAL_wound_sterilized.wav"
+}
+
+"HEV.torni_bleed"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HEAL_torni_bleed.wav"
+}
+
+"HEV.bleeding_stopped"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HEAL_bleeding_stopped.wav"
+}
+
+"HEV.blood_plasma"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HEAL_blood_plasma.wav"
+}
+
+"HEV.morphine_shot"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HEAL_morphine_shot.wav"
+}
+
+"HEV.medical_repaired"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HEAL_medical_repaired.wav"
+}
+
+"HEV.health_dropping2"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HLTH_health_dropping2.wav"
+}
+
+"HEV.health2_evac"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HLTH_health2_evac.wav"
+}
+
+"HEV.health_critical"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HLTH_health_critical.wav"
+}
+
+"HEV.health_crit_evac"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HLTH_health_crit_evac.wav"
+}
+
+"HEV.near_death"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HLTH_near_death.wav"
+}
+
+
+"HEV.near_death_evac"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\HLTH_near_death_evac.wav"
+}
+
+"HEV.blood_loss"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\DMG_blood_loss.wav"
+}
+
+"HEV.minor_lacerations"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\DMG_minor_lacerations.wav"
+}
+
+"HEV.major_lacerations"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\DMG_major_lacerations.wav"
+}
+
+"HEV.internal_bleeding"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo\hev\DMG_internal_bleeding.wav"
+}

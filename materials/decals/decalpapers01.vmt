@@ -1,0 +1,8 @@
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "decals/decalpapers01"
+	"$translucent" 1
+	"$decal" 1
+	"$decalscale" "0.10"
+}
+

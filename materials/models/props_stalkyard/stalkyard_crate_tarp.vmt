@@ -1,0 +1,7 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture" "models/props_stalkyard/stalkyard_crate_tarp"
+	"$nocull" "1"
+}
+
+

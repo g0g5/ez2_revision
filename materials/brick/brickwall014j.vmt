@@ -1,0 +1,11 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Brick/brickwall014j"
+	"$surfaceprop" "brick"
+	"%keywords" "c17downtown"
+
+	"$detail" "detail\noise_detail_01"
+	"$detailscale" "7.740"
+	"$detailblendfactor" .8
+	"$detailblendmode" 0
+}

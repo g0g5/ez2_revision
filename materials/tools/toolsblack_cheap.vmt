@@ -1,0 +1,6 @@
+SDK_UnlitGeneric
+{
+$surfaceprop default
+$basetexture "tools\toolsblack"
+"%noportal" 1
+}

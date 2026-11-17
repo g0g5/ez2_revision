@@ -1,0 +1,62 @@
+criterion "IsShadowWalker" "classname" "npc_shadow_walker"   required
+
+response Shadow_Walker_FoundEnemy
+{
+   speak "NPC_ShadowWalker.FoundEnemy" noscene
+}
+
+rule Shadow_Walker_FoundEnemy
+{
+	criteria    IsShadowWalker ConceptStartCombat
+	response    Shadow_Walker_FoundEnemy
+}
+
+response Shadow_Walker_Die
+{
+	speak "NPC_ShadowWalker.Death" noscene
+}
+
+rule Shadow_Walker_Die
+{
+	criteria		IsShadowWalker  ConceptTalkDeath
+	response		Shadow_Walker_Die
+}
+
+response Shadow_Walker_Pain
+{
+    speak "outland_07.Advisor_BarnScene_00_48_16" noscene
+    speak "NPC_ShadowWalker.Pain" noscene
+}
+
+rule Shadow_Walker_Pain 
+{
+    criteria    IsShadowWalker ConceptTalkWound
+    response    Shadow_Walker_Pain
+}
+
+response Shadow_Walker_Alert
+{
+    speak "NPC_ShadowWalker.Alert" noscene
+}
+
+rule Shadow_Walker_Alert 
+{
+    criteria    IsShadowWalker NPCAlert
+    response    Shadow_Walker_Alert
+}
+
+//Citizen Response
+response CitizenShadowWalker
+{
+   scene "scenes\episode_1\npc\$gender01\cit_alert_head07.vcd"
+   scene "scenes\episode_1\npc\$gender01\cit_alert_zombie03.vcd"
+   scene "scenes\episode_1\npc\$gender01\cit_alert_zombie06.vcd"
+   scene "scenes\episode_1\npc\$gender01\cit_alert_zombie08.vcd"
+}
+
+rule CitizenStartCombatShadowWalker
+{
+	criteria    IsCitizen ConceptStartCombat
+	enemy npc_shadow_walker required
+	response    CitizenShadowWalker
+}

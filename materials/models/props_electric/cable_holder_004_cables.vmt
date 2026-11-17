@@ -1,0 +1,7 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture" 		"models/props_electric/cable_holder_004_cables"
+	"$bumpmap" 		"models/props_electric/cable_holder_004_cables_normal"
+
+
+}

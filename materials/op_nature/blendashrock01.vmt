@@ -1,0 +1,11 @@
+SDK_WorldVertexTransition
+{
+	"$basetexture" "Nature/dirtfloor005b"
+	"$basetexture2" "nature/rockwall018a"
+	"$surfaceprop" "dirt"
+	"$surfaceprop2"	"rock"
+	"$blendmodulatetexture" "nature/blendtexture01"
+	"%detailtype" "redgrass_alt"
+	"$seamless_scale"	0.0078125
+}
+

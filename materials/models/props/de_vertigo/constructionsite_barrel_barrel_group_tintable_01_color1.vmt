@@ -1,0 +1,8 @@
+patch
+{
+	include materials\models\props\De_Vertigo\constructionSite_barrel.vmt
+	insert
+	{
+		"$color2" "{10 115 92}"
+	}
+}

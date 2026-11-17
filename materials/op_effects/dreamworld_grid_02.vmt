@@ -1,0 +1,28 @@
+"SDK_UnlitGeneric"
+{
+	"$basetexture" "op_effects/dreamworld_grid_02"
+	"$surfaceprop" "glass"
+	"$additive" "1"
+	"$translucent"	1
+	"$color"	"[1 1 3]"
+	"%keywords" "Other-Project"
+
+	"Proxies"
+	{
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+			"texturescrollrate" .5
+			"texturescrollangle" 270
+		}
+
+		"Sine"
+		{
+			"resultvar"	"$alpha"
+			"sinemin"	"0.5"
+			"sinemax"	"1"
+			"sineperiod"	"1.2"
+		}
+	}
+}

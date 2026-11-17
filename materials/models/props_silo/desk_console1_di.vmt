@@ -1,0 +1,7 @@
+SDK_Vertexlitgeneric
+{
+	"$basetexture"	"models\props_silo\desk_console1_di"
+	$detail detail\metal_detail_01
+	$detailscale 0.25
+	$detailblendfactor .5
+}

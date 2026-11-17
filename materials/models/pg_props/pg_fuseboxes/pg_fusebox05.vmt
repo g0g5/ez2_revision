@@ -1,0 +1,14 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\PG_props\pg_fuseBoxes/pg_fuseBox05"
+	"$bumpmap" "models\PG_props\pg_fuseBoxes/pg_fuseBox05_bump"
+        "$surfaceprop" "metal"
+	//"$nodecal" "1"
+	"$model" "1"
+
+	"$phong" "1"
+	"$phongexponent" "90"
+	"$phongboost"	"5"
+	"$phongfresnelranges"	"[0.05 0.5 1]"
+
+}

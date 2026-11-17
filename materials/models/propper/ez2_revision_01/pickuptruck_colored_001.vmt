@@ -1,0 +1,8 @@
+patch
+{
+	include Materials\models\props_vehicles\pickuptruck.vmt
+	insert
+	{
+		$color2 " {15 110 164} "
+	}
+}

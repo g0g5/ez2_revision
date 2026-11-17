@@ -1,0 +1,15 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models/props_lab/hev_charger_glass"
+	
+
+// Specularity
+	"$envmap" 			"env_cubemap"
+	"$envmapmask" "models/props_lab/hev_charger_glass_spec"
+	"$envmapsaturation" 0.25
+
+// Transparency
+	"$translucent" 1
+	
+	
+}

@@ -1,0 +1,8 @@
+Patch
+	{
+	include materials/models/props_vehicles/utility_truck.vmt
+	"insert"
+		{
+		"$color2" "{177 0 0}"
+		}
+	}

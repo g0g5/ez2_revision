@@ -1,0 +1,7 @@
+SDK_LightmappedGeneric
+{
+	$translucent 1
+	$basetexture Decals/decalmilitarynumber001e
+	$decal 1
+	$decalscale 0.25
+}

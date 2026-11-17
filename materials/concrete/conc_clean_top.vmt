@@ -1,0 +1,9 @@
+SDK_LightmappedGeneric
+{
+$baseTexture "concrete/conc_clean_top"
+$Surfaceprop concrete
+$ssbump 1
+//Fix SSBump causes texture overbright
+$color	"0.57735"
+$bumpmap "Concrete/conc_clean_height-ssbump"
+}

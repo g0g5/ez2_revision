@@ -1,0 +1,631 @@
+#include	"ez2_revision/scripts/soundscape_shared.txt"
+
+"revision_elevator"
+{
+	"playlooping"
+	{
+		"volume"	1
+		"pitch"		"100"
+
+		"wave"	"ambient\atmosphere\tunnel1.wav"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+}
+
+"revision_control_room_interior"
+{
+	"playlooping"
+	{
+		"volume"	0.7
+		"pitch"		100
+		"soundlevel"	"SNDLVL_50dB"
+		"wave"	"ambient\atmosphere\indoor1.wav"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_control_room"
+	}
+}
+
+"revision_bigpit_vista"
+{
+	"dsp"	"22"
+
+	"playlooping"
+	{
+		"volume"	0.75
+		"pitch"		100
+		"soundlevel"	"SNDLVL_50dB"
+		"wave"	"ambient\atmosphere\pipe1.wav"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	0.6
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_wind_interior"
+		"volume"	0.9
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_scream_far"
+		"volume"	1
+	}
+	// random machines
+	"playlooping"
+	{
+		"wave"	"ambient\areas\borealis\engine1.wav"
+		"position"	0
+		"volume"	0.6
+		"attenuation"	0.78
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\machines\air_conditioner_loop_1.wav"
+		"position"	1
+		"volume"	0.78
+		"attenuation"	0.92
+	}
+
+	// corpse's scream
+	"playlooping"
+	{
+		"wave"	"ambient\levels\citadel\citadel_ambient_scream_loop1.wav"
+		"volume"	"0.88"
+		"attenuation"	"0.85"
+		"position"	2
+	}
+	//pipe
+	"playlooping"
+	{
+		"wave"	"ambient\areas\air_exchange\pipe4.wav"
+		"position"	3
+		"volume"	0.6
+		"attenuation"	0.78
+	}
+
+	//random machine
+	"playlooping"
+	{
+		"volume"	0.3
+		"pitch"	100
+		"wave"	"ambient\levels\canals\manhack_machine_loop1.wav"
+		"position"	4
+	}
+	"playlooping"
+	{
+		"wave"	"ambient\levels\labs\equipment_beep_loop1.wav"
+		"volume"	0.4
+		"pitch"	"87"
+		"position"	5
+	}
+}
+
+"revision_bigpit_piperoom"
+{
+	"dsp"	"22"
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	0.6
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_wind_interior"
+		"volume"	0.9
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_scream_far"
+		"volume"	1
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\areas\roof_top\drone2.wav"
+		"volume"	0.9
+	}
+	//ceiling pipe
+	"playlooping"
+	{
+		"wave"	"ambient\areas\air_exchange\pipe2.wav"
+		"volume"	0.4
+		"attenuation"	0.2
+		"position"	0
+	}
+	//random machine
+	"playlooping"
+	{
+		"wave"	"ambient\levels\canals\manhack_machine_loop1.wav"
+		"volume"	0.5
+		"attenuation"	0.9
+		"position"	1
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\machines\lab_loop1.wav"
+		"volume"	0.3
+		"attenuation"	1
+		"position"	2
+	}
+}
+
+"revision_bigpit_shipment"
+{
+	"dsp"	"22"
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	0.6
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_wind_interior"
+		"volume"	0.9
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_scream_far"
+		"volume"	1
+	}
+
+	"playlooping"
+	{
+		"volume"	0.75
+		"pitch"		100
+		"soundlevel"	"SNDLVL_50dB"
+		"wave"	"ambient\atmosphere\pipe1.wav"
+	}
+	//random machine
+	"playlooping"
+	{
+		"wave"	"ambient\industrial\heavy_machinerun_st.wav"
+		"position"	0
+		"volume"	0.6
+		"pitch"		100
+		"attenuation"	0.8
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\industrial\heavy_machinerun4_st.wav"
+		"position"	1
+		"volume"	0.6
+		"pitch"		100
+		"attenuation"	0.8
+	}
+	//light
+	"playlooping"
+	{
+		"wave"	"ambient\machines\fluorescent_hum_1.wav"
+		"position"	2
+		"volume"	0.5
+		"pitch"		100
+		"attenuation"	1.2
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\machines\fluorescent_hum_2.wav"
+		"position"	3
+		"volume"	0.5
+		"pitch"		100
+		"attenuation"	1.2
+	}
+}
+
+"revision_bigpit_powerroom"
+{
+	"playlooping"
+	{
+		"wave"	"ambient\atmosphere\indoor1.wav"
+		"volume"	"0.7"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_control_room"
+		"volume"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	0.6
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_scream_far"
+		"volume"	1
+	}
+}
+
+"revision_office_first_lobby"
+{
+	"playlooping"
+	{
+		"volume"	"1"
+		"wave"		"ezamb\amb_abstract_air_lp_07.wav"
+		"pitch"		"100"
+		"attenuation"	"0"
+	}
+	//time anomaly
+	"playlooping"
+	{
+		"wave"	"ambient\finale\suspension_anomaly_loop.wav"
+		"pitch"	92
+		"volume"	0.8
+		"position"	0
+		"attenuation"	0.8
+	}
+
+	//tv no signal 1
+	"playlooping"
+	{
+		"volume"	"0.5"
+		"pitch"	"80"
+		"position"	"1"
+		"attenuation"	"0.8"
+		"wave"	"ambient\areas\d1_terminal_01\tv_loop1.wav"
+	}
+
+	//tv no signal 2
+	"playlooping"
+	{
+		"volume"	"0.5"
+		"pitch"	"80"
+		"position"	"2"
+		"attenuation"	"0.8"
+		"wave"	"ambient\areas\d1_terminal_01\tv_loop1.wav"
+
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_scream_far"
+		"volume"	1
+	}
+}
+
+"revision_office_hallway"
+{
+	"playlooping"
+	{
+		"volume"	"1"
+		"wave"		"ezamb\amb_abstract_air_lp_07.wav"
+		"pitch"		"100"
+		"attenuation"	"0"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_scream_far"
+		"volume"	1
+	}
+	//tv no signal
+	"playlooping"
+	{
+		"volume"	"0.7"
+		"pitch"	"100"
+		"position"	"0"
+		"attenuation"	"0.8"
+		"wave"	"ambient\areas\d1_terminal_01\tv_loop1.wav"
+	}
+	//vending machine
+	"playlooping"
+	{
+		"wave"	"ambient\machines\electrical_hum_1.wav"
+		"volume"	0.3
+		"attenuation"	"0.6"
+		"position"	1
+		"pitch"	"100"
+	}
+	//random machine
+	"playlooping"
+	{
+		"volume"	0.75
+		"pitch"	100
+		"wave"	"ambient\machines\wall_loop1.wav"
+		"position"	2
+	}
+	"playlooping"
+	{
+		"wave"	"ambient\levels\labs\equipment_beep_loop1.wav"
+		"volume"	0.4
+		"pitch"	"87"
+		"position"	3
+	}
+	//heater
+	"playlooping"
+	{
+		"wave"	"ambient\nuke\vent_03.wav"
+		"volume"	0.47
+		"pitch"	100
+		"position"	4
+		"attenuation"	0.72
+	}
+}
+
+"revision_office_interior"
+{
+	"playlooping"
+	{
+		"volume"	"1"
+		"wave"		"ezamb\amb_abstract_air_lp_08.wav"
+		"pitch"		"100"
+		"attenuation"	"0"
+	}
+
+	//random machine
+	"playlooping"
+	{
+		"volume"	"0.75"
+		"pitch"	"100"
+		"wave"	"ambient\machines\wall_loop1.wav"
+		"position"	"0"
+	}
+
+	"playrandom"
+	{
+
+		"time"		"5,10"
+		"volume"		"0.22,0.3"
+		"pitch"		"80,110"
+		"position"	1
+		"rndwave"
+		{
+
+		"wave"	"ambient/tones/equip2.wav"
+		"wave"	"ambient/tones/equip3.wav"
+		"wave"	"ambient/tones/equip4.wav"
+		"wave"	"ambient/tones/equip5.wav"
+		"wave"	"ambient/tones/equip1.wav"
+		}
+
+	}
+}
+
+"revision_trashdump"
+{
+	"playlooping"
+	{
+		"wave"	"ambient\atmosphere\tunnel1.wav"
+		"volume"	0.7
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+	//flies
+	"playlooping"
+	{
+		"wave"	"ambient\creatures\housefly_loop_01.wav"
+		"volume"	0.3
+		"position"	0
+		"attenuation"	0.82
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\creatures\housefly_loop_02.wav"
+		"volume"	0.3
+		"position"	1
+		"attenuation"	0.82
+	}
+}
+
+"revision_crusher_room"
+{
+	"playlooping"
+	{
+		"wave"	"ambient\atmosphere\tunnel1.wav"
+		"volume"	0.7
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_metalcreak"
+		"volume"	"0.75"
+	}
+	//wall console
+	"playlooping"
+	{
+		"wave"	"ambient\levels\canals\manhack_machine_loop1.wav"
+		"volume"	0.5
+		"attenuation"	1
+		"position"	0
+	}
+	//ac unit 
+		"playlooping"
+	{
+		"wave"	"ambient\machines\air_conditioner_loop_1.wav"
+		"volume"	0.7
+		"attenuation"	0.8
+		"position"	1
+	}
+}
+
+"revision_trashdump_piperoom"
+{
+	"playlooping"
+	{
+		"wave"	"ambient\atmosphere\tunnel1.wav"
+		"volume"	0.7
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_metalcreak"
+		"volume"	"0.75"
+	}
+	//wall console
+	"playlooping"
+	{
+		"wave"	"ambient\levels\labs\equipment_beep_loop1.wav"
+		"volume"	0.6
+		"pitch"	"85"
+		"position"	0
+	}
+	//pipe
+	"playlooping"
+	{
+		"wave"	"ambient\areas\air_exchange\pipe4.wav"
+		"volume"	0.4
+		"pitch"	"100"
+		"position"	1
+		"attenuation"	0.9
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\areas\air_exchange\pipe2.wav"
+		"volume"	0.4
+		"pitch"	"100"
+		"position"	2
+		"attenuation"	0.9
+	}
+}
+
+"revision_trashdump_ctrlroom"
+{
+	"playlooping"
+	{
+		"wave"	"ambient\atmosphere\underground_hall_loop1.wav"
+		"volume"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_control_room"
+		"volume"	1
+	}
+}
+
+"revision_trashdump_top"
+{	//Inherite from this soundscape with position offset 2
+	"playsoundscape"
+	{
+		"name"	"revision_trashdump"
+		"volume"	1
+		"position"	2
+	}
+
+	//wall console
+	"playlooping"
+	{
+		"wave"	"ambient\levels\labs\equipment_beep_loop1.wav"
+		"volume"	0.6
+		"pitch"	"100"
+		"position"	0
+		"attenuation"	1.2
+	}
+	//ac unit
+	"playlooping"
+	{
+		"wave"	"ambient\machines\thumper_amb.wav"
+		"volume"	0.8
+		"attenuation"	0.8
+		"position"	1
+	}
+}
+
+"revision_suppression_device"
+{
+	"playlooping"
+	{
+		"wave"	"ambient\atmosphere\tunnel1.wav"
+		"volume"	1
+	}
+
+	//suppression device
+	"playlooping"
+	{
+		"wave"	"ambient\levels\citadel\portal_beam_loop1.wav"
+		"volume"	0.7
+		"attenuation"	0.7
+		"position"	0
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\levels\citadel\field_loop2.wav"
+		"volume"	0.7
+		"attenuation"	1
+		"position"	1
+	}
+	//random machine
+	"playlooping"
+	{
+		"wave"	"ambient\levels\canals\manhack_machine_loop1.wav"
+		"volume"	0.5
+		"attenuation"	1
+		"position"	2
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\levels\labs\equipment_beep_loop1.wav"
+		"volume"	0.6
+		"pitch"	"100"
+		"position"	3
+		"attenuation"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+}

@@ -1,0 +1,16 @@
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "de_prodigy/concrete02"
+	"$surfaceprop" "concrete"
+	"%keywords" "cstrike" 
+
+	"$detail" "detail\noise_detail_01"
+	"$detailscale" "7.345"
+	"$detailblendfactor" .6
+	"$detailblendmode" 0
+	$bumpmap "Concrete/concretewall010a_height-ssbump"
+	$ssbump	1
+
+	//Fix SSBump causes texture overbright
+	"$color"	"0.57735"
+}

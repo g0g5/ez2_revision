@@ -1,0 +1,9 @@
+SDK_LightmappedGeneric
+{
+$baseTexture "plaster/sheetrock01"
+$surfaceprop plaster
+$bumpmap "plaster/sheetrockdepth01-ssbump"
+$ssbump 1
+//Fix SSBump causes overbright
+$color	"0.57735"
+}

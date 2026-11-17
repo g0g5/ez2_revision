@@ -1,0 +1,22 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture" "models\props\ar_dizzy\dizzy_plywood_stack\dizzy_plywood_stack_color"
+
+	"$envmapmask"	"models\props\ar_dizzy\dizzy_plywood_stack\dizzy_plywood_stack_mask"
+//	"$envmap"				"environment maps\metal_generic_003"
+//	"$envmap"				"env_cubemap"
+	"$envmap"				"env_cubemap"
+
+
+	
+	
+	"$envmaplightscale"		"1"
+	"$envmaplightscaleminmax" 	"[0 2]"
+
+	"$envmapcontrast" 		".9"
+
+	"$detail" "detail\wood_detail_01"
+	"$detailscale" "2.5"
+	"$detailblendfactor" .5
+	"$detailblendmode" 0
+}

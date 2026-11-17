@@ -1,0 +1,12 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "op_Concrete/concretewall011h"
+	"$detail" "detail/detailconcrete001a"
+	"$detailscale" 4
+	"%keywords" "airexchange,c17industrial"
+
+	"$bumpmap"	"Concrete/concretewall011b_ssbump"
+	"$ssbump"	1
+	//Fix SSBump causes texture overbright
+	"$color"	"0.57735"
+}

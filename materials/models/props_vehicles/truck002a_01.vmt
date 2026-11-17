@@ -1,0 +1,8 @@
+SDK_VertexLitGeneric
+{
+	$basetexture Models/props_vehicles/truck002a_01
+	$surfaceprop solidmetal
+	$envmap env_cubemap
+	$envmapmask Models/props_vehicles/truck002a_01_envmask
+	$envmaptint "[.125 .125 .125]"
+}

@@ -1,0 +1,99 @@
+"revision.radioman.long_silent_01"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "*vo/radioman/choreo_long_silent_01.wav"
+}
+
+"revision.radioman.long_silent_02"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "*vo/radioman/choreo_long_silent_02.wav"
+}
+
+"revision.radioman.long_silent_03"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "*vo/radioman/choreo_long_silent_03.wav"
+}
+
+"revision.radioman.alone_01"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "*vo/radioman/choreo_alone_01.wav"
+}
+
+"revision.radioman.alone_02"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "*vo/radioman/choreo_alone_02.wav"
+}
+
+"revision.radioman.alone_03"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "*vo/radioman/choreo_alone_03.wav"
+}
+
+"revision.radioman.cooperate_01"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+	"wave"  "*vo/radioman/choreo_cooperate_01.wav"
+}
+
+"revision.radioman.cooperate_02"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+	"wave"  "*vo/radioman/choreo_cooperate_02.wav"
+}
+
+"revision.radioman.cooperate_03"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+	"wave"  "*vo/radioman/choreo_cooperate_03.wav"
+}
+
+"revision.radioman.cooperate_04"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+	"wave"  "*vo/radioman/choreo_cooperate_04.wav"
+}

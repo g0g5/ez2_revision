@@ -1,0 +1,9 @@
+SDK_UnlitGeneric
+{
+	$basetexture tools/toolsblackgradient
+	$translucent 1
+	$ignorez 0
+	$nocull 1
+	%compilenoshadow	1
+}
+

@@ -1,0 +1,12 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Tile/tilewall005c_old"
+	"$surfaceprop" "tile"
+	"%keywords" "p9"
+	"$bumpmap" "tile/tilewall005abc_old_normal"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" .8
+	"$envmaptint" "[ .25 .25 .25]"
+}

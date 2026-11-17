@@ -1,0 +1,8 @@
+patch
+{
+	include materials/models/props/de_nuke/hr_nuke/metal_pipe_001/metal_pipe_001.vmt
+	insert
+	{
+		"$color2" "{148 0 0}"	
+	}
+}

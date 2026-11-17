@@ -1,0 +1,15 @@
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall_combinecore05a"
+	"$surfaceprop"  "metal"
+
+	"%keywords" "combine"
+	"$bumpmap" "Metal/metalwall077a_normal"
+	"$nodiffusebumplighting" 1
+	"$envmaptint" "[ .13 .43 .53 ]"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1.1
+	"$envmapsaturation" .4
+}

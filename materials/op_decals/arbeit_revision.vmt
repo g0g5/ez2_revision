@@ -1,0 +1,8 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: DecalBaseTimesLightmapAlphaBlend
+	"$translucent" 1
+	$basetexture "op_decals/arbeit_revision"
+	"$decal" 1
+	"$decalscale" 0.25
+}

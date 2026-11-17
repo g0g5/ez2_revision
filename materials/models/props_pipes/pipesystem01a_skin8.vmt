@@ -1,0 +1,11 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_pipes/pipesystem01a_skin8"
+	"$surfaceprop" "metal"
+
+	"$detail" "detail\bm_metal_detail_01"
+	"$detailscale" "8"
+	"$detailblendfactor" 1
+	"$detailblendmode" 0
+}
+

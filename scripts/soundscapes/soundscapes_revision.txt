@@ -1,0 +1,364 @@
+"revision_util_strange_snd"
+{
+	"dsp"	"0"
+	"dsp_volume"	"1"
+	"playrandom"
+	{
+		"time"	"18,30"
+		"volume"	"0.3,0.54"
+		"pitch"	"75,100"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_100dB"
+		"rndwave"
+		{
+			"wave"	"testcitadel\hit1.wav"
+			"wave"	"testcitadel\hit2.wav"
+			"wave"	"testcitadel\hit3.wav"
+			"wave"	"testcitadel\hit4.wav"
+			"wave"	"testcitadel\theme1.wav"
+			"wave"	"testcitadel\theme2.wav"
+			"wave"	"testcitadel\theme3.wav"
+			"wave"	"testcitadel\trans6.wav"
+			"wave"	"ambient\ez2\secretlab\facility_longcreepy01.wav"
+			"wave"	"ambient\ez2\secretlab\facility_longcreepy02.wav"
+		}
+	}
+}
+
+"revision_util_scream_far"
+{
+	"playrandom"
+	{
+		"time"	"15,45"
+		"volume"	"1"
+		"pitch"	"50,100"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_95dB"
+		"rndwave"
+		{
+			"wave"	"ambient\creatures\town_moan1.wav"
+			"wave"	"ambient\creatures\town_scared_breathing1.wav"
+			"wave"	"ambient\creatures\town_scared_breathing2.wav"
+			"wave"	"ambient\creatures\town_scared_sob1.wav"
+			"wave"	"ambient\ez2\secretlab\facility_random01.wav"
+			"wave"	"ambient\ez2\secretlab\facility_random02.wav"
+			"wave"	"ambient\ez2\secretlab\prey_scream01.wav"
+			"wave"	"ambient\ez2\secretlab\prey_scream02.wav"
+			"wave"	"ambient\ez2\secretlab\prey_scream03.wav"
+		}
+	}
+
+	"playrandom"
+	{
+		"time"	"12,30"
+		"volume"	"0.7"
+		"pitch"	"82,100"
+		"position"	"random"
+		"rndwave"
+		{
+			"wave"	"st_distant\st_distantcitizen\st_female01_distant_evac_casualty08.wav"
+			"wave"	"st_distant\st_distantcitizen\st_female01_distant_getdown02.wav"
+			"wave"	"st_distant\st_distantcitizen\st_female01_distant_getaway.wav"
+			"wave"	"st_distant\st_distantcitizen\st_female01_distant_runforyourlife02.wav"
+			"wave"	"st_distant\st_distantcitizen\st_male01_distant_shootthem.wav"
+			"wave"	"st_distant\st_distantcitizen\st_male01_distant_gethellout.wav"
+			"wave"	"st_distant\st_distantcitizen\st_male01_distant_evac_casualty08.wav"
+			"wave"	"st_distant\st_distantcitizen\st_male01_distant_no02.wav"
+		}
+	}
+}
+
+"revision_util_wind"
+{
+	"dsp"	"0"
+	"dsp_volume"	"1"
+	"playrandom"
+	{
+		"time"	"10,25"
+		"volume"	"1"
+		"pitch"	"100"
+		"soundlevel"	"SNDLVL_110dB"
+		"position"	"random"
+		"rndwave"
+		{
+			"wave"	"weather\wind_gust_10.wav"
+			"wave"	"weather\wind_gust_2.wav"
+			"wave"	"weather\wind_gust_8.wav"
+			"wave"	"weather\wind_gusty1.wav"
+			"wave"	"ambient\wind\wind_snippet5.wav"
+			"wave"	"ambient\wind\wind_snippet4.wav"
+			"wave"	"ambient\wind\wind_snippet3.wav"
+			"wave"	"ambient\wind\wind_snippet2.wav"
+			"wave"	"ambient\wind\wind_snippet1.wav"
+			"wave"	"ambient\wind\wind_moan2.wav"
+			"wave"	"ambient\wind\wind_hit1.wav"
+			"wave"	"ambient\wind\wind_hit2.wav"
+			"wave"	"ambient\wind\wind_hit3.wav"
+			"wave"	"ambient\wind\wind_med1.wav"
+			"wave"	"ambient\wind\wind_med2.wav"
+			"wave"	"ambient\wind\wind_moan1.wav"
+			"wave"	"ambient\wind\wind_moan4.wav"
+		}
+	}
+}
+
+"revision_util_wind_interior"
+{
+	"dsp"	"1"
+
+	"playrandom"
+	{
+		"time"	"10,35"
+		"volume"	"1"
+		"pitch"	"100"
+		"position"	"random"
+		"rndwave"
+		{
+			"wave"	"ambient\atmosphere\hole_hit1.wav"
+			"wave"	"ambient\atmosphere\hole_hit2.wav"
+			"wave"	"ambient\atmosphere\hole_hit3.wav"
+			"wave"	"ambient\atmosphere\hole_hit4.wav"
+			"wave"	"ambient\atmosphere\hole_hit5.wav"
+		}
+	}
+}
+
+"revision_util_metalcreak"
+{
+	"dsp"	"0"
+	"dsp_volume"	"1"
+	"playrandom"
+	{
+		"time"	"15,30"
+		"volume"	"1"
+		"pitch"	"100"
+		"position"	"random"
+		"rndwave"
+		{
+			"wave"	"ambient\materials\creaking.wav"
+			"wave"	"ambient\materials\metal4.wav"
+			"wave"	"ambient\materials\metal5.wav"
+			"wave"	"ambient\materials\metal9.wav"
+			"wave"	"ambient\levels\outland\ol03_binsqueak01_short.wav"
+			"wave"	"ambient\levels\outland\ol03_binsqueak01_med.wav"
+			"wave"	"ambient\levels\outland\ol03_binsqueak03_med.wav"
+			"wave"	"ambient\levels\outland\ol03_binsqueak03_short.wav"
+			"wave"	"ambient\levels\outland\ol03_binsqueak02_short.wav"
+			"wave"	"ambient\levels\outland\ol03_binsqueak02_med.wav"
+		}
+	}
+	"playrandom"
+	{
+		"time"	"10,40"
+		"volume"	"0.7,0.9"
+		"pitch"	"60,100"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_40dB"
+		"rndwave"
+		{
+			"wave"	"ambient\areas\borealis\scripted\vent_scurry_soft.wav"
+			"wave"	"ambient\areas\borealis\scripted\vent_scurry_hard.wav"
+			"wave"	"ambient\materials\vent_scurry_medium.wav"
+		}
+	}
+}
+
+
+"revision_util_control_room"
+{
+	"dsp"	"1"
+
+	//no signle console
+	"playlooping"
+	{
+		"volume"	"0.5"
+		"pitch"	"100"
+		"position"	"0"
+		"attenuation"	"0.8"
+		"wave"	"ambient\areas\d1_terminal_01\tv_loop1.wav"
+	}
+	//computer or random machine
+	"playlooping"
+	{
+		"volume"	"0.8"
+		"pitch"	"100"
+		"position"	"1"
+		"attenuation"	0.6
+		"wave"	"hl1\ambience\computalk2.wav"
+	}
+
+	"playlooping"
+	{
+		"volume"	"0.4"
+		"pitch"	"100"
+		"position"	"2"
+		"wave"	"ambient\levels\canals\manhack_machine_loop1.wav"
+	}
+
+	"playlooping"
+	{
+		"volume"	"0.5"
+		"pitch"	"80"
+		"position"	"3"
+		"attenuation"	"0.9"
+		"wave"	"hl1\ambience\signalgear1.wav"
+	}
+}
+//Basic interior soundscape
+"revision_interior"
+{
+	"dsp"	"1"
+
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.75"
+		"pitch"	"100"
+		"wave"	"ambient\atmosphere\drone1lp.wav"
+	}
+	"playsoundscape"
+	{
+		"name"	"revision_util_strange_snd"
+		"volume"	"0.6"
+	}
+	"playsoundscape"
+	{
+		"name"	"revision_util_metalcreak"
+		"volume"	"0.75"
+	}
+	"playsoundscape"
+	{
+		"name"	"d3_citadel.util_hits"
+		"volume"	"0.5"
+	}
+
+	//wall console
+	"playlooping"
+	{
+		"volume"	"0.75"
+		"pitch"	"100"
+		"wave"	"ambient\levels\canals\manhack_machine_loop1.wav"
+		"position"	"0"
+	}
+
+	"playrandom"
+	{
+
+		"time"		"8,18"
+		"volume"		"0.22,0.3"
+		"pitch"		"80,110"
+		"position"	1
+		"rndwave"
+		{
+
+		"wave"	"ambient/tones/equip2.wav"
+		"wave"	"ambient/tones/equip3.wav"
+		"wave"	"ambient/tones/equip4.wav"
+		"wave"	"ambient/tones/equip5.wav"
+		"wave"	"ambient/tones/equip1.wav"
+		}
+
+	}
+	//vents
+	"playlooping"
+	{
+		"volume"	"0.7"
+		"pitch"	"100"
+		"position"	"2"
+		"attenuation"	"0.8"
+		"wave"	"ambient\nuke\vent_01.wav"
+	}
+
+	"playlooping"
+	{
+		"volume"	"0.3"
+		"pitch"	"80"
+		"position"	"3"
+		"attenuation"	"1.1"
+		"wave"	"ambient\nuke\vent_02.wav"
+	}
+	//air conditioner
+	"playlooping"
+	{
+		"wave"	"ambient\machines\air_conditioner_loop_1.wav"
+		"volume"	"0.6"
+		"pitch"	"100"
+		"position"	"4"
+		"attenuation"	"0.88"
+	}
+}
+//When a soundscape wannas use the background random sounds of *revision_interior* but not that looping one
+//and position one, use this instead
+"revision_interior_shared"
+{
+	"dsp"	"1"
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_strange_snd"
+		"volume"	"0.6"
+	}
+	//"playsoundscape"
+	//{
+	//	"name"	"revision_util_metalcreak"
+	//	"volume"	"0.75"
+	//}
+	"playsoundscape"
+	{
+		"name"	"d3_citadel.util_hits"
+		"volume"	"0.5"
+	}
+}
+
+"revision_icecave"
+{
+	"dsp"	"0"
+
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"	"100"
+		"wave"	"ambient/atmosphere/drone1lp.wav"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_strange_snd"
+		"volume"	"0.3"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"d3_citadel.util_hits"
+		"volume"	"0.6"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_wind_interior"
+		"volume"	"0.8"
+	}
+}
+
+"revision_timewalker_portal"
+{
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior"
+		"volume"	"1"
+		//This *position* is not the one you think
+		//its purpose is offsets each position index of the sub-scape
+		"position"	"1"
+	}
+
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"	"100"
+		"attenuation"	"0.75"
+		"position"	0
+		"wave"	"borealis\small_anomaly_idleloop.wav"
+	}
+
+}

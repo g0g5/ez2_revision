@@ -1,0 +1,9 @@
+patch
+{
+	include materials\lights\white001.vmt
+	insert
+	{
+		"$color"	"{0 255 125}"
+		"$reflectivity"	"{0 255 125}"
+	}
+}

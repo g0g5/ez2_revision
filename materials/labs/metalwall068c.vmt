@@ -1,0 +1,6 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "LABS/metalwall068c"
+	"$surfaceprop" "metal"
+	"%keywords" "labs"
+} 

@@ -1,0 +1,9 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "WAREHOUSE/SE1_concrete_trim_07"
+	"$bumpmap" "WAREHOUSE/SE1_concrete_trim_07_normal"
+	"$surfaceprop" "concrete"
+	"%keywords" "warehouse"
+} 
+
+

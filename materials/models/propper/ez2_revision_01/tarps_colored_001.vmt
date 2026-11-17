@@ -1,0 +1,8 @@
+patch
+{
+	include materials\models\propper\ez2_revision_01\tarps.vmt
+	insert
+	{
+		$color2 " {15 64 87} "
+	}
+}

@@ -1,0 +1,17 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metaltruss017a"
+	"$surfaceprop" "metal"
+
+	"$bumpmap" "Metal/metaltruss017a_as_n"
+	"$envmaptint" "[ .25 .25 .35 ]"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+
+        "$detail" "detail\bm_metal_detail_01"
+	"$detailscale" "6"
+	"$detailblendfactor" 1
+	"$detailblendmode" 0
+
+	"%keywords" "c17industrial,wasteland"
+}

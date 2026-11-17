@@ -1,0 +1,4 @@
+WindowImposter
+{
+	"$envmap" "op_effects/fake_skybox_coldlake.hdr"
+}

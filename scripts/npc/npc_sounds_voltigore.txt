@@ -1,0 +1,152 @@
+//============================================================================================================
+//Voltigore sounds start here
+//============================================================================================================
+"NPC_Voltigore.Idle"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+    "rndwave"
+    {
+        "wave"  "voltigore\voltigore_idle1.wav"
+        "wave"  "voltigore\voltigore_idle2.wav"
+        "wave"  "voltigore\voltigore_idle3.wav"
+    }
+}
+
+"NPC_Voltigore.Alert"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+    "rndwave"
+    {
+        "wave"  "voltigore\voltigore_alert1.wav"
+        "wave"  "voltigore\voltigore_alert2.wav"
+        "wave"  "voltigore\voltigore_alert3.wav"
+    }
+}
+
+"NPC_Voltigore.Pain"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+    "rndwave"
+    {
+        "wave"  "voltigore\voltigore_pain1.wav"
+        "wave"  "voltigore\voltigore_pain2.wav"
+        "wave"  "voltigore\voltigore_pain3.wav"
+        "wave"  "voltigore\voltigore_pain4.wav"
+    }
+}
+
+"NPC_Voltigore.Death"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+    "rndwave"
+    {
+        "wave"  "voltigore\voltigore_die1.wav"
+        "wave"  "voltigore\voltigore_die2.wav"
+        "wave"  "voltigore\voltigore_die3.wav"
+    }
+}
+
+"NPC_Voltigore.Attack1"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+    "wave"  "voltigore\voltigore_attack_shock.wav"
+}
+
+"NPC_Voltigore.Bite"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+    "rndwave"
+    {
+        "wave"  "voltigore\voltigore_attack_melee1.wav"
+        "wave"  "voltigore\voltigore_attack_melee2.wav"
+    }
+}
+
+"NPC_Voltigore.Eat"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+    "wave"      "voltigore\voltigore_eat.wav"
+}
+
+"NPC_Voltigore.FoundEnemy"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+    "rndwave"
+    {
+        "wave"  "voltigore\voltigore_communicate1.wav"
+        "wave"  "voltigore\voltigore_communicate2.wav"
+        "wave"  "voltigore\voltigore_communicate3.wav"
+    }
+}
+
+//What? Explode sounds? We don't know the sound used in OPFOR so I use vort's explode sound as placeholder here
+"NPC_Voltigore.Explode"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+    "rndwave"
+    {
+        "wave"      "npc\vort\vort_explode1.wav"    
+        "wave"      "npc\vort\vort_explode2.wav"  
+    }
+    
+}
+
+"NPC_Voltigore.Growl"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+    "rndwave"
+    {
+        "wave"  "voltigore\voltigore_run_grunt1.wav"
+        "wave"  "voltigore\voltigore_run_grunt2.wav"
+    }
+}

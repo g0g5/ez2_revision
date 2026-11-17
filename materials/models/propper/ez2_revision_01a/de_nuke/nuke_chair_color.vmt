@@ -1,0 +1,6 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture"            "models/props/de_nuke/hr_nuke/nuke_chair/nuke_chair_color"
+	"$envmap"                 "env_cubemap"
+	"$envmapmask"             "models/props/de_nuke/hr_nuke/nuke_chair/nuke_chair_color"
+}

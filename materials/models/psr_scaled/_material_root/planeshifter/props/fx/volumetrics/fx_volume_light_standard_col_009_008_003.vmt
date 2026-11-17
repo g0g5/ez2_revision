@@ -1,0 +1,8 @@
+Patch
+	{
+	include materials/planeshifter/props/fx/volumetrics/fx_volume_light_standard.vmt
+	"insert"
+		{
+		"$color2" "{9 8 3}"
+		}
+	}

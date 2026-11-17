@@ -1,0 +1,10 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_silo/wall_console2_ol"
+
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models/props_silo/wall_console2_ol_ref"
+	$detail detail\metal_detail_01
+	$detailscale 0.25
+	$detailblendfactor .5
+}

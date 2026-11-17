@@ -1,0 +1,13 @@
+SDK_LightmappedGeneric
+{
+	$basetexture concrete/concretewall011l
+	$surfaceprop concrete
+	//$detail detail\concrete_detail_06	
+	//$detailscale 2
+	$detailblendfactor 1
+	$detailblendmode 0
+
+	"$detail" "detail/detailconcrete001a"
+	"$detailscale" 4
+
+}

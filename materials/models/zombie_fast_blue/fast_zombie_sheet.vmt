@@ -1,0 +1,14 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models/Zombie_Fast_blue/fast_zombie_sheet"
+	"$alphatest" 1
+	"$bumpmap" "models/zombie_fast_blue/fast_zombie_sheet_normal"
+	"$surfaceprop" "flesh"
+	"$model" "1"
+	"$halflambert" "1"
+	"$phong" "1"
+	"$phongboost" "5"
+	"$phongexponent" 25
+ 									
+	"$phongfresnelranges"	"[.2 .6 1]"
+}

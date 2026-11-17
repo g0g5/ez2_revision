@@ -1,0 +1,6 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture" "models/props_vehicles/minitrain_002_needle"
+        "$alphatest" 1
+}
+

@@ -1,0 +1,10 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" 	"models\props_generic/Storage_Cabinet"
+	"$envmap"	"env_cubemap"
+	"$envmapmask"	"models\props_generic/Storage_Cabinet_Mask"
+	
+	"%keywords" "bms"
+    "$model" 1
+
+}

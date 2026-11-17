@@ -1,0 +1,8 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "decals/glue/glue_edge01"
+	"$nocull" 1
+	"$translucent" 1
+	"$decal"	1
+	"$decalscale"	0.25
+}

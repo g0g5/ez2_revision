@@ -1,0 +1,139 @@
+"Vox_c1_generic_01"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_generic_01.wav"
+}
+
+"Vox_c1_generic_02"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_generic_02.wav"
+}
+
+"Vox_c1_generic_03"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_generic_03.wav"
+}
+
+"Vox_c1_generic_04"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_generic_04.wav"
+}
+
+"Vox_c1_generic_05"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_generic_05.wav"
+}
+
+"Vox_c1_generic_06"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_generic_06.wav"
+}
+
+"Vox_c1_generic_07"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_generic_07.wav"
+}
+
+"revision.vox_foundbadcop"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "*vo/vox_foundbadcop.wav"
+}
+
+"vox_c1m2_generic_01"
+{
+	    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_m2_generic_01.wav"
+}
+
+"vox_c1m2_generic_02"
+{
+	    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_m2_generic_02.wav"
+}
+
+"vox_c1m2_generic_03"
+{
+	    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_m2_generic_03.wav"
+}
+
+"vox_c1m2_generic_04"
+{
+	    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_m2_generic_04.wav"
+}
+
+"vox_c1m2_generic_05"
+{
+	    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_m2_generic_05.wav"
+}
+
+"vox_c1m2_generic_06"
+{
+	    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+    "wave"  "vo/vox_c1_m2_generic_06.wav"
+}

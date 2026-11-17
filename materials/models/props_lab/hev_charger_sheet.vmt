@@ -1,0 +1,25 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" 	"Models/props_lab/hev_charger_sheet"
+	"$envmap" "env_cubemap"	
+//	"$envmapmask" "Models/props_lab/hev_charger_mask"
+	"$envmapcontrast" 1
+	"$envmapsaturation" .5
+	"$envmaptint" "[0.8 0.8 0.8]"
+//	"$model" 1
+	"$selfillum" 1
+        "$detail" "detail\bm_metal_detail_01"
+	"$detailscale" "4"
+	"$detailblendfactor" 0.8
+	"$detailblendmode" 0
+
+        "$phong" "1"
+	"$phongexponent" "50"
+	"$phongboost"	 "1"
+	"$phongfresnelranges"   "[.4 .8 30]"
+
+	"$rimlight" "1"				
+	"$rimlightexponent" "15"		
+	"$rimlightboost" ".1"			
+}
+

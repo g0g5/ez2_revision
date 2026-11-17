@@ -1,0 +1,8 @@
+SDK_LightmappedGeneric
+{
+$baseTexture "plaster/plaster_ceiling_01"
+$surfaceprop plaster
+
+
+"%keywords" l4d2
+}

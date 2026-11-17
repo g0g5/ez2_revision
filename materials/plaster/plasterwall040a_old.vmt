@@ -1,0 +1,12 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "Plaster/plasterwall040a_old"
+	"$surfaceprop" "plaster"
+	"%keywords" "c17downtown,c17skyscraper"
+
+	"$detail" "detail\plaster_detail_01"
+	"$detailscale" "6.783"
+	"$detailblendfactor" .8
+	"$detailblendmode" "0"
+}

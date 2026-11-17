@@ -1,0 +1,12 @@
+SDK_VertexLitGeneric
+{
+	// Original shader: BaseTexture
+	"$basetexture" "models/props_c17/door01b_train_metal_02"
+	"$surfaceprop" "metal"
+
+
+	"$detail" "detail\metal_detail_01"
+	"$detailscale" "4.283"
+	"$detailblendfactor" .8
+	"$detailblendmode" "0"
+}

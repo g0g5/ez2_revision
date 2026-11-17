@@ -1,0 +1,131 @@
+criterion "IsHEVCitizen" "classname" "npc_hevcitizen"  required
+criterion "IsMajorDMG"  "damage" ">30" required
+criterion "IsNearDead" "health" "<40"   required
+criterion "IsCritical" "health" "<75"   required
+criterion "IsNeedHelp" "health" "<120"   required
+criterion "ConceptHevIsAutoHealing" "Concept" "HevIsAutoHealing"    required
+
+// 常规伤害（子弹等）
+response "HEVCitizenTakeGenericDamage"
+{
+    speak    "HEV.blood_loss"   noscene respeakdelay 5
+}
+
+rule "HEVCitizenTakeGenericDamage"
+{
+    criteria    IsHEVCitizen    ConceptTalkWound    DamageTypeGeneric
+	response    HEVCitizenTakeGenericDamage
+}
+
+// 撕裂伤（猎头蟹，僵尸等）
+response "HEVCitizenTakeSlashDamageSmall"
+{
+    speak    "HEV.minor_lacerations"   noscene respeakdelay 5
+}
+
+rule "HEVCitizenTakeSlashDamageSmall"
+{
+    criteria    IsHEVCitizen    ConceptTalkWound    DamageTypeSlash
+	response    HEVCitizenTakeSlashDamageSmall
+}
+
+response "HEVCitizenTakeSlashDamageLarge"
+{
+    speak    "HEV.major_lacerations"   noscene respeakdelay 5
+}
+
+rule "HEVCitizenTakeSlashDamageLarge"
+{
+    criteria    IsHEVCitizen    ConceptTalkWound    DamageTypeSlash IsMajorDMG
+	response    HEVCitizenTakeSlashDamageLarge
+}
+
+//冲击波伤害（狗眼）
+response "HEVCitizenTakeSonicDamage"
+{
+    speak    "HEV.internal_bleeding"   noscene respeakdelay 5
+}
+
+rule "HEVCitizenTakeGenericDamage"
+{
+    criteria    IsHEVCitizen    ConceptTalkWound    DamageTypeSonic
+	response    HEVCitizenTakeSonicDamage
+}
+
+
+//嘟嘟哒嘟嘟哒
+response "HEVCitizenDie"
+{
+    sentence    "HEV_DEAD"  noscene
+}
+
+rule "HEVCitizenDie"
+{
+    criteria    IsHEVCitizen    ConceptTalkDeath
+    response    HEVCitizenDie
+}
+//自动医疗系统
+response "HEVCitizenAutoMedic"
+{
+    speak "HEV.administering_medical"   noscene respeakdelay 1800 then self ConceptHevIsAutoHealing foo:0 0
+    speak "HEV.automedic_on"    noscene respeakdelay 1800   then self ConceptHevIsAutoHealing foo:0 0
+}
+
+rule "HEVCitizenAutoMedic"
+{
+    criteria    IsHEVCitizen    ConceptTalkWound    IsMajorDMG
+    response    HEVCitizenAutoMedic
+}
+
+response "HEVCitizenPostAutoMedic"
+{
+    speak "HEV.sterilized_morphine" noscene
+    speak "HEV.torni_bleed" noscene
+    speak "HEV.bleeding_stopped" noscene
+    speak "HEV.blood_plasma" noscene
+    speak "HEV.morphine_shot" noscene
+    speak "HEV.medical_repaired" noscene
+}
+
+rule "HEVCitizenPostAutoMedic"
+{
+    criteria    IsHEVCitizen    ConceptHevIsAutoHealing
+    response HEVCitizenPostAutoMedic
+}
+
+// 生命值低于120
+response "HEVCitizenNeedHelp"
+{
+    speak   "HEV.health_dropping2"  noscene
+    speak   "HEV.health2_evac"  noscene
+}
+
+rule "HEVCitizenNeedHelp"
+{
+    criteria    IsHEVCitizen    IsNeedHelp  ConceptTalkWound
+    response    HEVCitizenNeedHelp
+}
+//生命值低于75
+response "HEVCitizenCritical"
+{
+    speak   "HEV.health_critical" noscene
+    speak   "HEV.health_crit_evac"  noscene
+}
+
+rule "HEVCitizenCritical"
+{
+    criteria    IsHEVCitizen    IsCritical  ConceptTalkWound
+    response    HEVCitizenCritical
+}
+//生命值低于40
+response "HEVCitizenNearDead"
+{
+    speak   "HEV.near_death" noscene
+    speak   "HEV.near_death_evac"  noscene
+}
+
+rule "HEVCitizenNearDead"
+{
+    criteria    IsHEVCitizen    IsNearDead  ConceptTalkWound
+    response    HEVCitizenNearDead
+}

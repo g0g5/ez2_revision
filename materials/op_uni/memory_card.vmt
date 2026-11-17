@@ -1,0 +1,7 @@
+// Taken from Other-Life
+"SDK_UnlitGeneric"
+
+{
+	"$basetexture" "op_uni/memory_card"
+	"$surfaceprop" "glass"
+}

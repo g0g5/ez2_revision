@@ -1,0 +1,10 @@
+patch
+{
+	include materials\concrete/concretewall011b.vmt
+	insert
+	{
+		"$bumpmap"	"Concrete/concretewall011b_ssbump"
+		"$ssbump"	1
+		$color	" {68 106 147} "
+	}
+}

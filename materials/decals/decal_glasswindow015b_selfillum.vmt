@@ -1,0 +1,15 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmapSelfIllum
+	"$basetexture" "Glass/glasswindow015b"
+	"$selfillum" 1
+	"$surfaceprop" "glass"
+	"$decal" 1
+	"$decalscale" 0.25
+	"%keywords" "window"
+
+	"$detail" "detail\dt_texture01"
+	"$detailscale" "24.0"
+	"$detailblendfactor" .8
+	"$detailblendmode" "0"
+}

@@ -1,0 +1,9 @@
+patch
+{
+	include materials\tools\toolswhite.vmt
+	insert
+	{
+		$decal	1
+		$decalscale	0.25
+	}
+}

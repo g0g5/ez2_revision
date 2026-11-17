@@ -1,0 +1,11 @@
+SDK_LightmappedGeneric
+{
+	$basealphaenvmapmask 1
+	$basetexture metal/metalwall033a
+	$envmap env_cubemap
+	$envmaptint "[.07 .04 .04]"
+	"$envmapcontrast" .5
+	$fresnelreflection 0.1
+	$surfaceprop metal
+	"%keywords" "c17industrial,combine"
+}

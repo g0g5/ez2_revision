@@ -1,0 +1,25 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/hastor/humans/femassassin/femassassin_nvg_red_glow"
+	$selfillum "1"
+	//$selfillumtint "[3 -2 -2]"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmaptint" "[0.2 0.2 0.2]"
+
+	"$cloakpassenabled" "1"
+	"$refractamount" "1"
+
+	"Proxies"
+	{
+		"AssassinCloak"
+		{
+			"resultVar" "$cloakfactor"
+		}
+
+		"AssassinCloak"
+		{
+			"resultVar" "$refractamount"
+		}
+	}
+}

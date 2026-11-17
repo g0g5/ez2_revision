@@ -1,0 +1,7 @@
+SDK_LightmappedGeneric
+{
+ $baseTexture "overlays\edge_dirt/dirt-1"
+ $translucent 1
+ $decal 1
+ $vertexalpha 1
+}

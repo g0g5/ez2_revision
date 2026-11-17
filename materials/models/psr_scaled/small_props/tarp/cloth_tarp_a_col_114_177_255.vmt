@@ -1,0 +1,8 @@
+Patch
+	{
+	include materials/models/small_props/tarp/cloth_tarp_a.vmt
+	"insert"
+		{
+		"$color2" "{114 177 255}"
+		}
+	}

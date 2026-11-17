@@ -1,0 +1,9 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture"            "de_nuke/hr_nuke/hazard_stripe_001"
+//	"$bumpmap"                "concrete/hr_c/hr_concrete_wall_006_normals"
+//	"$bumptransform"          "center 0 0 scale 4 .5 rotate 0 translate 0 0"
+	"$surfaceprop"            "concrete"
+	"$decal" 1
+	"$decalscale" 0.25
+}

@@ -1,0 +1,10 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_silo\equipment1_as"
+	"$envmap" 	"env_cubemap"
+	"$envmapmask"	"models\props_silo\equipment1_as_spec"
+	"$envmaptint" "[ .75 .75 .75 ]"
+	"$envmapcontrast"	0.5
+	//"$envmapsaturation"	1
+	"$surfaceprop" "metal" 
+}

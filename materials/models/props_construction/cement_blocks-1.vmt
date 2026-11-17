@@ -1,0 +1,10 @@
+SDK_VertexLitGeneric
+{
+ $baseTexture "models\props_construction/cement_blocks-1"
+ $bumpmap "models\props_construction/cement_blocks-1_normal"
+ 
+ $phong 1
+ $phongboost "1.4"
+ $phongfresnelranges "[.5 6 22]"
+ $phongexponent 6
+}

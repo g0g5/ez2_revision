@@ -1,0 +1,16 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture"		"Nature\icesnow1"
+	"$lightwarptexture" 	"Nature\snow01a_warp"
+	"$bumpmap"              "Nature\icesnow1_n"
+
+	"$envmap" "env_cubemap"
+   	"$envmaptint" "[.9.9.10]"
+	"$envmapsaturation" ".01"
+	"$envmapcontrast" "0.2"
+	"$envmapFresnel" "1"
+	"$normalmapalphaenvmapmask" 1
+
+	"$surfaceprop" "glass"
+	"%keywords" "AS"
+}

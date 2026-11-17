@@ -1,0 +1,38 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\hastor\humans\femassassin/base_f_d"
+	"$bumpmap" "models\hastor\humans\femassassin/base_f_n"
+        "$lightwarptexture" "models\hastor\humans\femassassin\Base_M_caucasian_wrp"
+        $halflambert 0
+	"$nodecal" "1"
+	"$model" "1"
+	"$surfaceprop" "flesh"
+
+// -- From here down is new stuff which will only be applied if $phong is set to 1 --
+        "$phong" "1"
+        "$phongboost" "1"
+	"$phongexponenttexture" "models/hastor/humans/femassassin/femaleface_exponent"
+        "$phongtint" "[.85 .85 1]"
+        "$phongfresnelranges" "[.2 .5 5]"
+
+// Rim lighting parameters
+	"$rimlight" "1"				// To enable rim lighting (requires phong)
+	"$rimlightexponent" "80"             // Exponent for phong component of rim lighting
+	"$rimlightboost" ".5"	               // Boost for ambient cube component of rim lighting
+
+	"$cloakpassenabled" "1"
+	"$refractamount" "1"
+
+	"Proxies"
+	{
+		"AssassinCloak"
+		{
+			"resultVar" "$cloakfactor"
+		}
+
+		"AssassinCloak"
+		{
+			"resultVar" "$refractamount"
+		}
+	}
+}

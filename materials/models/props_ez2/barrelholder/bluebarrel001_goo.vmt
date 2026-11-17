@@ -1,0 +1,16 @@
+
+SDK_VertexLitGeneric
+{
+	"$surfaceprop"	"alienflesh"
+	"$model" "1"
+
+	"$baseTexture" "Models/props_borealis/bluebarrel001_goo"
+		
+	//rimlight parameters
+	"$rimlight" "1"
+	"$rimlightexponent" "5"
+	"$rimlightboost" "1"
+	"$selfillum" "1"
+	"$selfIllumFresnel" "1"
+	"$selfIllumFresnelMinMaxExp" "[0.0 1.0 1.0]" // 0.0 1.0 1.0 is the default	
+}

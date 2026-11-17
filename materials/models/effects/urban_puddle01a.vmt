@@ -1,0 +1,24 @@
+SDK_VertexLitGeneric
+{
+        "$basetexture" "models\effects\urban_puddle01a"
+        "$bumpmap"     "models\effects\urban_puddle01a_normal"
+
+        "$translucent" "1"
+        "$ALPHATESTREFERENCE" ".8"
+        "$fresnelreflection" ".03"
+
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ 0.6 0.4 0.4 ]"
+	"$normalmapalphaenvmapmask" 1	
+	"$envmapsaturation" ".01"
+	"$envmapcontrast" "0.1"
+
+	"$phong" "1"
+	"$phongexponent" 95
+	"$phongboost" "2"
+
+	"$rimlight" "1"						
+	"$rimlightexponent" "8"				
+	"$rimlightboost" ".3"
+	"$rimmask" "1"
+}

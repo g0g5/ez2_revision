@@ -1,0 +1,9 @@
+patch
+{
+	include materials\models\propper\ez2_revision_intro\de_nuke\metal_crate_001b.vmt
+	insert
+	{
+		"$color2" "{ 12 92 109 }"
+		"$envmaptint" "[ .25 .25 .25 ]"
+	}
+}

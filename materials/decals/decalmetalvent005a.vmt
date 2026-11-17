@@ -1,0 +1,7 @@
+"DecalBaseTimesLightmapAlphaBlendSelfIllum"
+{
+	$basetexture "Decals/decalmetalvent005a"
+	"$selfillumtexture" "decals/decalmetalventmask005a"
+	"$decalscale" 0.25
+	"%keywords" "LEAK,airexchange,c17industrial"
+}

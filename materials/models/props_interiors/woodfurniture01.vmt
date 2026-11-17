@@ -1,0 +1,21 @@
+SDK_VertexLitGeneric
+{
+        "$basetexture" "models\props_interiors/woodfurniture01"
+	"$bumpmap"	"models\props_institutes\batbody_normal"
+
+        "$detail" "detail\dt_wood1"
+	"$detailscale" "6.283"
+	"$detailblendfactor" 0.7
+	"$detailblendmode" 0
+
+
+	"$rimlight" "1"				
+	"$rimlightexponent" "120"             
+	"$rimlightboost" ".1"	       
+
+        "$phong" "1"
+        "$phongexponent" "70"
+        "$phongboost" 1
+        "$phongtint" "[1 1 1]"
+        "$phongfresnelranges" "[.4 .8 30]"	
+}

@@ -1,0 +1,21 @@
+patch
+{
+	include materials\concrete\milflr001.vmt
+	insert
+	{
+		"$envmap"	""
+
+		"$detail" "detail\noise_detail_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .6
+		"$detailblendmode" 0
+
+		"$bumpmap"	"bumpmaps/bump_generic01"
+
+		"$phongtint" "[1 1 1]"
+		"$phongexponet" "100"
+		"$phongexponent"	32.000000
+		"$phongboost"		0.900000
+		"$phong"		1
+	}
+}

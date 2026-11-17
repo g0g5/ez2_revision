@@ -1,0 +1,6 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "WAREHOUSE/SE1_metal_wall_trim_02"
+	"$surfaceprop" "metal"
+	"%keywords" "warehouse"
+}

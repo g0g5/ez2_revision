@@ -1,0 +1,14 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models/props_pipes/Pipesystem01a_skin6"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmaptint" "[ .125 .125 .125]"
+
+	"$detail" "detail\bm_metal_detail_01"
+	"$detailscale" "8"
+	"$detailblendfactor" 2
+	"$detailblendmode" 0
+}
+

@@ -1,0 +1,9 @@
+"SDK_UnlitGeneric"
+{
+	"$basetexture" "op_effects/fakefog_l4d2_predawn"
+	"$translucent" 1
+	"%compilepassbullets" 1
+	"$nodecal" 1
+	"$nofog" "1"
+	"%keywords" "Other-Project"
+}

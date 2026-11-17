@@ -1,0 +1,5 @@
+SDK_VertexLitGeneric
+{
+	// Original shader: VertexLitMaskedEnvMappedTexture
+	"$basetexture" "models/timewalkers/radioguy/odessa_sheet"
+}

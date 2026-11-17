@@ -1,0 +1,5 @@
+"SDK_vertexlitGeneric"
+{
+	"$basetexture" "models\items/itemcrate_sheet2"
+	"$surfaceprop" "wood"
+}

@@ -1,0 +1,45 @@
+Convars.SetBool("sk_healthvial_backpack", true)
+local healthvial_backpack_num = Convars.SetInt("sk_healthvial_max", 6);
+//Seems like the game
+
+local EnableHealthvial_Backpack = function(ent)
+{
+	local game_skills = Convars.GetInt("skill")
+	if (ent.GetHealth() <= 50)
+	{
+		if ( game_skills == 1 )
+		{
+			Convars.SetInt("sk_healthvial", 10)
+		}
+		if ( game_skills == 2 )
+		{
+			Convars.SetInt("sk_healthvial", 15)
+		}
+		if ( game_skills == 3 )
+		{
+			Convars.SetInt("sk_healthvial", 20)
+		}
+	}
+	else
+	{
+		Convars.SetInt("sk_healthvial", 10)
+	}
+
+	return 0
+}
+
+local ScriptInit = function(ent)
+{
+	player.GetOrCreatePrivateScriptScope()
+	printl("Enabling Healthvial Backpack")
+	player.SetContextThink( "helathvial_backpack", EnableHealthvial_Backpack, 0 )
+}
+
+ListenToGameEvent("player_spawn", ScriptInit, "")
+
+Hooks.Add( this, "OnRestore", function()
+{
+	player.GetOrCreatePrivateScriptScope()
+	printl("Enabling Healthvial Backpack")
+	player.SetContextThink( "helathvial_backpack", EnableHealthvial_Backpack, 0 )
+}, "helathvial_backpack_RESTORE" );

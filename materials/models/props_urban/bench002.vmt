@@ -1,0 +1,24 @@
+SDK_VertexLitGeneric
+{
+        "$baseTexture" "models/props_urban/bench002"
+        "$bumpmap"     "metal\SILOWALL_0_backwall_normal"
+
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmaptint" "[.4 .4 .4]" 
+
+        "$detail" "detail\bm_metal_detail_01"
+	"$detailscale" "12"
+	"$detailblendfactor" .8
+	"$detailblendmode" 0
+
+	"$rimlight" "1"				
+	"$rimlightexponent" "120"             
+	"$rimlightboost" ".1"	       
+
+        "$phong" "1"
+        "$phongexponent" "70"
+        "$phongboost" 1
+        "$phongtint" "[1 1 1]"
+        "$phongfresnelranges" "[.4 .8 30]"	
+}

@@ -1,0 +1,133 @@
+"Zombiecop.Charge"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+	{
+		"wave"	"npc/metrozombie/zp_charge1.wav"
+		"wave"	"npc/metrozombie/zp_charge2.wav"
+		"wave"	"npc/metrozombie/zp_charge3.wav"
+	}
+}
+
+// play when zombine holds grenade
+
+"Zombiecop.ReadyGrenade"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"95, 104"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+	{
+		"wave"	"npc/metrozombie/zp_readygrenade1.wav"
+		"wave"	"npc/metrozombie/zp_readygrenade2.wav"	
+	}
+}
+
+// play scuffright/scuffleft when zombine charges
+
+"Zombiecop.ScuffRight"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.95"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_65db"
+
+	"rndwave"
+	{
+		"wave"	"npc/metrozombie/gear1.wav"
+		"wave"	"npc/metrozombie/gear2.wav"
+	}
+}
+
+"Zombiecop.ScuffLeft"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.95"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_65db"
+
+	"rndwave"
+	{
+
+		"wave"	"npc/zombie/foot_slide1.wav"
+		"wave"	"npc/metrozombie/gear3.wav"
+	}
+}
+
+
+"Zombiecop.Pain"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"95, 104"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+	{
+		"wave"	"npc/metrozombie/zp_pain1.wav"
+		"wave"	"npc/metrozombie/zp_pain2.wav"
+		"wave"	"npc/metrozombie/zp_pain3.wav"
+		"wave"	"npc/metrozombie/zp_pain4.wav"
+	}
+}
+
+"Zombiecop.Alert"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.80"
+	"pitch"			"95, 104"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+	{
+		"wave"	"npc/metrozombie/zp_alert1.wav"
+		"wave"	"npc/metrozombie/zp_alert2.wav"
+		"wave"	"npc/metrozombie/zp_alert3.wav"
+	}
+}
+
+"Zombiecop.Idle"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.75"
+	"pitch"		"92, 105"
+
+	"soundlevel"	"SNDLVL_65db"
+
+	"rndwave"
+	{
+		"wave"	"npc/metrozombie/zp_idle1.wav"
+		"wave"	"npc/metrozombie/zp_idle2.wav"
+		"wave"	"npc/metrozombie/zp_idle3.wav"
+		"wave"	"npc/metrozombie/zp_idle4.wav"
+	}
+}
+
+"Zombiecop.Die"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.95"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+	"rndwave"
+	{
+		"wave"	"npc/metrozombie/zp_die2.wav"
+		"wave"	"npc/metrozombie/zp_die3.wav"
+		"wave"	"npc/metrozombie/zp_die4.wav"
+		"wave"	"npc/zombie/zombie_die3.wav"
+	}
+}
+

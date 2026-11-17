@@ -1,0 +1,9 @@
+SDK_VertexLitGeneric
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "models/timewalkers/jumpteam/citizen_sheet"
+	"$halflambert" 1
+
+	"$selfillum" 1
+	"$selfillummask" "models/timewalkers/jumpteam/citizen_illum"
+}

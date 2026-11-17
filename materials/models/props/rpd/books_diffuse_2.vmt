@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props/rpd/books_diffuse_2"
+	"$surfaceprop" "Paper"
+        	"$nocull" 1
+	"$alphatest" 1
+}

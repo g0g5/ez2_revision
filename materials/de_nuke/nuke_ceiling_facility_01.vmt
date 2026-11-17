@@ -1,0 +1,9 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"de_nuke\nuke_ceiling_facility_01"
+	"$surfaceprop" "concrete"
+$bumpmap "concrete/concrete_modular_floor001_height-ssbump"
+$ssbump 1
+//Fix $ssbump causes texture overbright
+$color	"0.57735"
+}

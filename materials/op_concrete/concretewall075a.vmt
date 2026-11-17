@@ -1,0 +1,14 @@
+patch
+{
+	include materials\concrete\concretewall075a.vmt
+	insert
+	{
+		"$surfaceprop" "concrete"
+		"%keywords" "c17downtown"
+
+		"$detail" "detail\noise_detail_01"
+		"$detailscale" "7.54"
+		"$detailblendfactor" .8
+		"$detailblendmode" 0
+	}
+}

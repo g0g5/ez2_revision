@@ -1,0 +1,16 @@
+/custom/
+/bin/**
+!/bin/*.dll
+/save/
+/downloadlists/
+/cfg/config.cfg
+/cfg/server_blacklist.txt
+/demoheader.tmp
+/ep1_gamestats.dat
+/gamestate.txt
+/stats.txt
+/voice_ban.dt
+
+*.log
+*.cache
+*.vmx

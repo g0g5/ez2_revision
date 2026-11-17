@@ -1,0 +1,11 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall_combinecore02a"
+	"$surfaceprop"  "metal"
+	"$selfillum" "1"
+
+	"$detail" "detail\metal_detail_01"
+	"$detailscale" "4.283"
+	"$detailblendfactor" .8
+	"$detailblendmode" "0"
+}

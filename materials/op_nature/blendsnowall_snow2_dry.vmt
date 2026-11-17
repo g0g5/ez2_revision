@@ -1,0 +1,14 @@
+SDK_WorldVertexTransition
+{
+	"$basetexture" "nature/rockwall_snow2"
+	"$basetexture2" "op_nature/icesnow1"
+	"$surfaceprop" "rock"
+	"$bumpmap" "Nature/rockwall003a_snow_normal"
+	"$bumpmap2" "op_nature/icesnow1_n"
+
+	//"$blendmodulatetexture" "ground/snowblendtexture"
+	"$blendmodulatetexture" "op_nature/icesnow1_blendtexture"
+	"$seamless_scale" 0.005
+}
+
+

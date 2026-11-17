@@ -1,0 +1,7 @@
+patch
+{
+	include materials\lights\light_orange001.vmt
+	insert
+	{
+	}
+}

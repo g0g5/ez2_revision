@@ -1,0 +1,8 @@
+patch
+{
+	include materials\Metal\forest_metal_04c.vmt
+	insert
+	{
+		$color	0.57735
+	}
+}

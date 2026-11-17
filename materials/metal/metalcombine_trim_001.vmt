@@ -1,0 +1,5 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metalcombine_trim_001"
+	"$surfaceprop" "Metal"
+}

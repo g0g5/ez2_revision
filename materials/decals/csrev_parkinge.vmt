@@ -1,0 +1,11 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"decals\CSREV_parkinge"
+	"$alphatest" 	"1"
+	//"$GBUFFER_FORCE" 	"1"
+	//"$translucent" 	"1"
+	"$decal" "1"
+	"$decalscale" 	"0.25"
+	"$surfaceprop" 	"concrete"
+	"%keywords"	"BMS, CSREV"
+}

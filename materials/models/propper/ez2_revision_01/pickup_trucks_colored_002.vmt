@@ -1,0 +1,8 @@
+patch
+{
+	include materials\models\propper\ez2_revision_01\pickup_trucks.vmt
+	insert
+	{
+		$color2 " {189 13 13} "
+	}
+}

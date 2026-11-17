@@ -1,0 +1,14 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "decals/decal_glasswindow055a"
+	"$surfaceprop" "glass"
+	"$decal" 1
+	"$alphatest" 1
+	"$decalscale" 0.25
+	"%keywords" "window"
+
+	"$detail" "detail\dt_texture01"
+	"$detailscale" "24.0"
+	"$detailblendfactor" .8
+	"$detailblendmode" "0"
+}

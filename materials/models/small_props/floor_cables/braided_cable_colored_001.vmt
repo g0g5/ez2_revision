@@ -1,0 +1,8 @@
+patch
+{
+	include materials\models\small_props\floor_cables\braided_cable.vmt
+	insert
+	{
+		$color2	"{205 52 52}"
+	}
+}

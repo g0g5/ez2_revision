@@ -1,0 +1,20 @@
+"SDK_UnlitTwoTexture"
+{
+	"$basetexture" "dev/dev_prisontvoverlay004"
+	"$texture2" "dev/dev_scanline"
+	"$surfaceprop" "glass"
+	"$additive" "1"
+
+	"%keywords" "Other-Project"
+
+	"Proxies"
+	{
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" .10
+			"texturescrollangle" 270
+		}
+	}
+}

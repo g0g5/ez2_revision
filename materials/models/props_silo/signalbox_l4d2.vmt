@@ -1,0 +1,5 @@
+SDK_VertexLitGeneric
+{
+$basetexture "Models/props_silo/signalbox_l4d2"
+$surfaceprop metal
+}

@@ -1,0 +1,5 @@
+SDK_LightmappedGeneric
+{
+	$basetexture "de_nuke/nuke_tilefloor_01"
+	$surfaceprop Tile
+}

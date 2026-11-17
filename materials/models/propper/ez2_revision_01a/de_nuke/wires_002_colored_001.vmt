@@ -1,0 +1,9 @@
+patch
+{
+	include materials\models\propper\ez2_revision_01a\de_nuke\wires_002.vmt
+	insert
+	{
+		$color2	"{3 98 142}"
+	}
+}
+

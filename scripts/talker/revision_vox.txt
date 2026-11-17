@@ -1,0 +1,22 @@
+//============================================================================================================
+//  Arbeit automatic announcement system, Similar to the HL1 VOX 
+//
+//============================================================================================================
+criterion "IsVox" "concept" "announcement" required
+criterion "Chapter1_2ndmap" "map" "ez2_revision_01a" required
+response "VOX_Chapter1_2ndmap"
+{
+    speak "Vox_c1_generic_01" noscene respeakdelay "15"
+    speak "Vox_c1_generic_02" noscene respeakdelay "15"
+    speak "Vox_c1_generic_03" noscene respeakdelay "15"
+    speak "Vox_c1_generic_04" noscene respeakdelay "15"
+    speak "Vox_c1_generic_05" noscene respeakdelay "15"
+    speak "Vox_c1_generic_06" noscene respeakdelay "15"
+    speak "Vox_c1_generic_07" noscene respeakdelay "15"
+}
+
+rule "VOX_Chapter1_2ndmap"
+{
+    criteria IsVox Chapter1_2ndmap
+    response VOX_Chapter1_2ndmap
+}

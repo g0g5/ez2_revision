@@ -1,0 +1,45 @@
+//============================================================================================================
+// Some of the Arbeit scientists records various messages about events of Arbeit Omega Facility from past to current.
+// Player can find them during the whole mod
+//============================================================================================================
+criterion IsRadioman "classname" "radioman" required
+criterion IsProcessingScene "concept" "TLK_RADIO" required
+
+response "BadCop_radiobox_reaction"
+{
+    sequential
+    response "BadCopCommentInterest" box:1 //Hmmm
+    speak "BC_C4_2b_timewasup" box:2 //I guess their time was up
+}
+
+rule "BadCop_radiobox_reaction"
+{
+    criteria IsBadCop 
+    response "BadCop_radiobox_reaction"
+}
+
+response "Radiobox_01_lost_contact"
+{
+    // Follow up Response rules
+    // target response context delay
+    scene "scenes/revision_radioman_long_silent.vcd" then !Player BadCop_radiobox_reaction box:1 1
+}
+
+rule Radiobox_01_aperture_lost_contact
+{
+    criteria IsRadioman
+    subject "radio_01_lost_contact" required
+    response "Radiobox_01_lost_contact"
+}
+
+response "Radiobox_02_nomore_aperture"
+{
+    scene "scenes/revision_radioman_alone.vcd" then !Player BadCop_radiobox_reaction box:2 2
+}
+
+rule Radiobox_02_nomore_aperture
+{
+    criteria IsRadioman
+    subject "radio_02_nomore_aperture" required
+    response "Radiobox_02_nomore_aperture"
+}

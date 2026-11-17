@@ -1,0 +1,11 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" 	"models\props_stalkyard\pallet"
+	"$bumpmap"	"models\props_stalkyard\pallet_norm"
+
+        "$detail" "detail\dt_wood1"
+	"$detailscale" "6.283"
+	"$detailblendfactor" 0.7
+	"$detailblendmode" 0
+
+}

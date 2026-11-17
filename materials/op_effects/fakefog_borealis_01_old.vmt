@@ -1,0 +1,9 @@
+"SDK_UnlitGeneric"
+{
+	"$basetexture" "op_effects/fakefog_borealis_01_old"
+	"$translucent" 1
+	"%compilepassbullets" 1
+	"$nodecal" 1
+	"$nofog" "1"
+	"%keywords" "Other-Project"
+}

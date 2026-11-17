@@ -1,0 +1,29 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/weapons/AR-15/STANAG_Mag"
+	"$bumpmap" "models/weapons/AR-15/STANAG_Mag_N"
+	"$envmapmask"	"models/weapons/AR-15/STANAG_Mag_S"
+	"$phongexponenttexture" "models/weapons/AR-15/STANAG_Mag_S"
+
+	"$color2" 				"[0.75 0.75 0.75]"
+	
+	"$normalmapalphaenvmapmask"     	 "1" 
+	"$envmap"			"env_cubemap"
+	"$envmaptint"			"0.5"
+	"$envmapfresnel"			"1"
+
+	"$phong" 			"1"
+	"$phongboost"			"2.5"
+	"$phongexponent"			"10"
+	"$phongtint"			"[0.8 0.9 1.0]"
+	"$phongfresnelranges"		"[0.6 0.85 1.1]"
+	"$phongalbedotint" 			"1"
+
+	"$halflambert" 			"1"
+	"$model"				"1"
+
+	"$rimlight"			"1"
+	"$rimlightexponent"			"50"	
+	"$rimlightboost"			"2.5" 
+	"$rimmask"			"1"
+}

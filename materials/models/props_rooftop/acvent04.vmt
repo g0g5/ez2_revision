@@ -1,0 +1,9 @@
+SDK_VertexLitGeneric
+{
+        "$basetexture" "Models/props_rooftop/ACVent04"
+
+        "$detail" "detail\bm_metal_detail_01"
+	"$detailscale" "10"
+	"$detailblendfactor" .8
+	"$detailblendmode" 0
+}

@@ -1,0 +1,7 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"tile/ceilingtilea"
+	"$surfaceprop" "ceiling_tile"
+	$envmap env_cubemap
+	$envmapmask "tile/ceilingtilea_ref"
+}

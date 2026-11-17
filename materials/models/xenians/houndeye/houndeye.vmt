@@ -1,0 +1,5 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\xenians\houndeye\houndeye"
+	"$bumpmap" "models\xenians\houndeye\houndeye_normals"
+}

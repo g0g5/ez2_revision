@@ -1,0 +1,12 @@
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "concrete/cinderwall04"
+	"$Surfaceprop" "concrete"
+	"$bumpmap" 	"concrete/cindmap02-ssbump"
+	"$ssbump" "1"
+	//Fix SSBump causes texture overbright
+	$color	"0.57735"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" "1"
+	"$envmaptint" "[ .05 .05 .05 ]"
+}

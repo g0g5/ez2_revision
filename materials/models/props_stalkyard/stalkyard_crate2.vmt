@@ -1,0 +1,7 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" 	"models\props_stalkyard\stalkyard_crate2"
+	"$envmapmask"	"models\props_stalkyard\stalkyard_crate2_specmask"
+	"$envmap" "env_cubemap"
+   	"$envmaptint" "[.04 .04 .04]"
+}

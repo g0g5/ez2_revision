@@ -1,0 +1,13 @@
+patch
+{
+	include materials\concrete\prodwlla.vmt
+	insert
+	{
+		"$detail" "detail\noise_detail_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" 1
+		"$detailblendmode" 0
+
+		"$bumpmap"	"bumpmaps/bump_generic01"
+	}
+}

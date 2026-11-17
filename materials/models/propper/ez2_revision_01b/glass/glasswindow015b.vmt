@@ -1,0 +1,7 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture"		"Glass/glasswindow015b"
+	"$selfillum"		"1"
+	"%keywords"		"c17industrial,wasteland"
+	"$model"		"1"
+}

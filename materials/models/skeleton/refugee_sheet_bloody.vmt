@@ -1,0 +1,7 @@
+SDK_VertexLitGeneric
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "models/skeleton/refugee_sheet_bloody"
+	//"$halflambert" 1
+	"$bumpmap" "models/Humans/Male/Group05/citizen_sheet_normal"
+}

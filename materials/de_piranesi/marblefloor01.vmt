@@ -1,0 +1,14 @@
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "de_piranesi/marblefloor01"
+	"$surfaceprop" "Tile"
+ 	"$envmap" "env_cubemap"
+	"$envmapcontrast" "1"
+	"$envmapmask" "de_piranesi/marblefloor01_spec"
+	"%keywords" "cstrike" 
+
+	"$detail" "detail/bm_paint_detail_01"
+	"$detailblendfactor" "0.8"
+	"$detailscale" "8.52"
+	"$detailblendmode" "0"
+}

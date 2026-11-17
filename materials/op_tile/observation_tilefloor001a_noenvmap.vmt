@@ -1,0 +1,12 @@
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "Tile/observation_tilefloor001a"	
+	"$surfaceprop" "tile"
+	"%keywords" "portal"
+
+	//"$bumpmap" "tile/observation_tilefloor001a_normal"
+	"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+	"$ssbump" "1"
+	//Fix SSBump causes texture overbright
+	"$color"	"0.57735"
+}

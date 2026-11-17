@@ -1,0 +1,10 @@
+SDK_VertexLitGeneric
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "models/timewalkers/arbeitrebel/citizen_sheet"
+	"$halflambert" 1
+
+	"$selfillum" 1
+	"$selfillummask"  "models/timewalkers/arbeitrebel/citizen_illum"
+	"$selfillumtint" "[0.7 0.7 0.7]"
+}

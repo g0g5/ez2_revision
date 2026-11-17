@@ -1,0 +1,13 @@
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "concrete/csrev_dark_concrete_01"
+	"$surfaceprop" "concrete"
+	"$bumpmap"	"concrete/csrev_dark_concrete_01_normal"
+
+	"$detail" "detail\bm_concrete_detail_05"
+	"$detailscale" 5
+	"$detailblendfactor" 1
+	"$detailblendmode" 0
+
+	"%keywords" "bms, CSREV, Andrea"
+}

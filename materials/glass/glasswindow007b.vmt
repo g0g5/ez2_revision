@@ -1,0 +1,12 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Glass/glasswindow007b"
+	"$surfaceprop" "glass"
+	"$translucent" 1
+
+	"$envmapmask" "glass/glasswindow007a_mask"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.4 .2 .5]"
+
+	"%keywords" "AS"
+}

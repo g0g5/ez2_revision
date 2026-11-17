@@ -1,0 +1,7 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmapAlphaBlend
+	"$basetexture" "Glass/glasswindow015c_beta"
+	"$surfaceprop" "glass"
+	"%keywords" "c17industrial,c17skyscraper,wasteland"
+}

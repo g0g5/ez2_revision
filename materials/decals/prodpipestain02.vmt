@@ -1,0 +1,8 @@
+
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "Decals/prodpipestain02"
+	"$decal" 1
+	"$decalscale" 0.35
+}

@@ -1,0 +1,12 @@
+SDK_WorldVertexTransition
+{
+	"$basetexture" "concrete/concrete_bts_floor002a"
+	"$basetexture2" "concrete/concretefloor008a"
+	"$surfaceprop" "concrete"
+	"$surfaceprop2" "concrete"
+
+	//"$blendmodulatetexture" "nature/pave_blendtexture01"
+	"$blendmodulatetexture" "nature/blend_texture_01"
+}
+
+

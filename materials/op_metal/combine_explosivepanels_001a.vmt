@@ -1,0 +1,9 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"op_metal/combine_explosivepanels_001a"
+//	"$envmap" "env_cubemap"
+//	"$envmaptint" 0.25 0.25 0.25
+//	"$envmapmask" "models/props_combine/combine_explosivepanels_001a_specular"
+	"$selfillum" "1"
+	"$surfaceprop"	metal
+}

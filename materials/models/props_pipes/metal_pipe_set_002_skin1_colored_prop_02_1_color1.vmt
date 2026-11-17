@@ -1,0 +1,9 @@
+patch
+{
+	include materials/models/props_pipes/metal_pipe_set_002_skin1.vmt
+	insert
+	{
+	"$color2" "{8 104 159}"
+
+	}
+}

@@ -1,0 +1,21 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"concrete\sy_concretewall_blocks_002b"
+	"$bumpmap"	"concrete\sy_concretewall_blocks_002_norm"
+
+	"$basetexturetransform" "center .5 .5 scale 2 2 rotate 0 translate 0 0"
+
+	"$normalmapalphaenvmapmask" 1
+	"$envmaptint" "[ .2 .15 .15 ]"
+	"$envmapcontrast" ".8"
+	"$envmap" "env_cubemap"
+
+	"$surfaceprop" "concrete"
+
+	"$detail" 			"detail\bm_cinderblock_detail_02"
+	"$detailscale" "5"
+	"$detailblendfactor" .8
+	"$detailblendmode" 0
+
+	"%keywords" "Jenn0, bms"
+}

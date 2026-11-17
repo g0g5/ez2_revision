@@ -1,0 +1,28 @@
+"SDK_Unlittwotexture"
+{
+	"$basetexture" "op_Effects/com_shield002b"
+	//"$texture2" "Effects/com_shield004b"
+	//"$texture2"	"dev/dev_combinescanline"
+	"$texture2"	"dev/dev_scanline"
+	"$translucent" "1"
+	"$additive" 1
+	"$nodecal" 1
+
+	"Proxies"
+	{
+
+
+		//"TextureScroll"
+		//{
+		//	"texturescrollvar" "$basetexturetransform"
+		//	"texturescrollrate" .02
+		//	"texturescrollangle" 90
+		//}
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" .1
+			"texturescrollangle" 90
+		}
+	}
+}

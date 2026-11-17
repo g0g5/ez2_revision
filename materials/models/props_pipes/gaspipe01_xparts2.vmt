@@ -1,0 +1,13 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture" "models/props_pipes/gaspipe01_xparts2"
+	"$bumpmap" "models/props_pipes/gaspipe01_xparts2_normal"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" "1"
+	"$envmapcontrast" "0.8"
+	"$envmapsaturation" "1.0"
+	"$envmaptint" "[ 0.6 0.6 0.6 ]"	
+	"$multipass" "1"
+    "$model" 1
+
+}

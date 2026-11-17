@@ -1,0 +1,8 @@
+Patch
+	{
+	include materials/models/props_vehicles/4carz1024_arbeit.vmt
+	"insert"
+		{
+		"$color2" "{109 198 255}"
+		}
+	}

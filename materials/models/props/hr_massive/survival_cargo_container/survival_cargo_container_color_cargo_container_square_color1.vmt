@@ -1,0 +1,8 @@
+patch
+{
+	include materials\models\props\hr_massive\survival_cargo_container\survival_cargo_container_color.vmt
+	insert
+	{
+		"$color2" "{132 0 0}"
+	}
+}

@@ -1,0 +1,5 @@
+SDK_LightmappedGeneric
+{
+	$basetexture "de_nuke/nuke_metalwall_02"
+	$surfaceprop Metal
+}

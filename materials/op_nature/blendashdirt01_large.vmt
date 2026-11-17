@@ -1,0 +1,8 @@
+patch
+{
+	include materials\nature\blendashdirt01.vmt
+	insert
+	{
+		$seamless_scale	0.00390625
+	}
+}

@@ -1,0 +1,17 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Building_Template/Building_Template021g_old"
+	"$surfaceprop" "concrete"
+
+	"$detail" "detail\plaster_detail_01"
+	"$detailscale" "8.283"
+	"$detailblendfactor" 1.2
+	"$detailblendmode" "0"
+
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ .75 .75 .75]"
+	"$bumpmap" "Building_Template/Building_Template022g_old_normal_mask"
+}

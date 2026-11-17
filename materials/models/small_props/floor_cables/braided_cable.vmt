@@ -1,0 +1,11 @@
+SDK_VertexLitGeneric
+{
+	$basetexture "models/small_props/floor_cables/braided_cable_basecolor"
+	$bumpmap "models/small_props/floor_cables/braided_cable_normal"
+	$surfaceprop Plastic
+
+	$phong 1
+	$phongfresnelranges "[0.5 0.75 1]"
+	$phongexponent 61
+	$phongboost 1.55
+}

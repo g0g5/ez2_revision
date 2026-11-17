@@ -1,0 +1,23 @@
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "concrete/subway_concretewall_01a"
+
+	"$bumpmap" "concrete/subway_concretewall_01a_ssbump"
+	"$ssbump" "1"
+	$color "0.57735"
+//	"$envmap" "env_cubemap"
+//	"$normalmapalphaenvmapmask" 1
+//	"$envmaptint" "[ .5 .5 .5 ]"
+
+	//"$bumptransform" "center 0 0 scale .5 .5 rotate 0 translate 0 0"
+
+	//"$detail" "detail\detail_concrete_02_ssbump"
+	//"$detailscale" "2.5"
+	//"$detailblendfactor" .5
+	//"$detailblendmode" 10
+
+	"$detail" "detail\noise_detail_01"
+	"$detailscale" "4.25"
+	"$detailblendfactor" .5
+	"$detailblendmode" 0
+}

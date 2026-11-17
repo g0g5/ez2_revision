@@ -1,0 +1,8 @@
+SDK_LightmappedGeneric
+{
+	$basetexture "de_nuke/nuke_tilefloor_01"
+	$surfaceprop Tile
+	"$envmap" "env_cubemap"
+	"$envmapmask" "tile\milflr002_ref"
+	"$envmaptint"	"[1.5 1.5 1.5]"
+}

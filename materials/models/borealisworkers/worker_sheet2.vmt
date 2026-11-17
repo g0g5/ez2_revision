@@ -1,0 +1,12 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture" "models/borealisworkers/worker_sheet2"
+	"$bumpmap" "models/borealisworkers/worker_sheet_normal_alive"
+	"$phong" "1"
+	"$phongexponent" "7"
+	"$phongboost"	"8"
+	"$phongfresnelranges"	"[0.04 0.6 1]"
+	"$rimlight" "1"
+	"$rimlightexponent" "5"
+	"$rimlightboost" ".80"
+}

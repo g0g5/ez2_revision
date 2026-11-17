@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "skybox/cold_lakeup"
+	"$nofog" 1
+	"$ignorez" 1
+}

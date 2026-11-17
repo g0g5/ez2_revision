@@ -1,0 +1,16 @@
+SDK_VertexLitGeneric
+
+{
+
+	"$basetexture" "metal/metalgrate011a"
+
+	"%compilepassbullets" 1
+
+	"$surfaceprop" "metalgrate"
+
+	"%keywords" "c17industrial,kraken"
+
+	"$alphatest" 1
+
+}
+

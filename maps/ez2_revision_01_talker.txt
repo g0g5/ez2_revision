@@ -1,0 +1,13 @@
+criterion "SubjectRemarkTimeWalker" "subject" "time_walker" required
+
+response BadCopRemarkTimeWalker
+{
+    speak "BC_C4_2b_timewasup" noscene
+    speak "BC_C42b_timeitself"  noscene
+}
+
+rule BadCopRemarkTimeWalker
+{
+	criteria IsBadCop ConceptTalkRemark SubjectRemarkTimeWalker IsSubjectNear200 NeverRemarked
+	response BadCopRemarkTimeWalker
+}

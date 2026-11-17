@@ -1,0 +1,10 @@
+"LightmappedGeneric"
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "Concrete/concretewall012c_old"
+	"$surfaceprop" "concrete"
+	"%keywords" "airexchange,c17industrial"
+
+	//"$bumpmap"	"Concrete/concretewall011b_ssbump"
+	//"$ssbump"	1
+}

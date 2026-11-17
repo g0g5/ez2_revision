@@ -1,0 +1,9 @@
+SDK_LightmappedGeneric
+{
+$baseTexture "overlays/carpark_as_7"
+$translucent 1
+$vertexcolor 1
+$vertexalpha 1
+$decal 1
+"%keywords" AS
+}

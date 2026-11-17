@@ -1,0 +1,6 @@
+SDK_Unlitgeneric
+{
+$baseTexture "tools/fogvolume"
+$translucent 1
+%CompileTrigger 1
+}

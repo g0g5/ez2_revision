@@ -1,0 +1,9 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concretewall011j"
+	"$detail" "detail/detailconcrete001a"
+	"$detailscale" 4
+	"$surfaceprop" "concrete"
+	"%keywords" "airexchange,c17industrial"
+
+}

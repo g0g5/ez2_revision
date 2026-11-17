@@ -1,0 +1,11 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTexture
+	"$basetexture" "doorpack/g_skin6"
+	"$surfaceprop" "wood"
+
+		"$detail" "detail\wood_detail_01"
+		"$detailscale" "2.563"
+		"$detailblendfactor" .8
+		"$detailblendmode" "0"
+}

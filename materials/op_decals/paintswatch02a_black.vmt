@@ -1,0 +1,8 @@
+patch
+{
+	include materials\overlays\paintswatch02a.vmt
+	insert
+	{
+		$color	" [-0.05 -0.09 -0.04] "
+	}
+}

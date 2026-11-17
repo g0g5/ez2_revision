@@ -1,0 +1,9 @@
+patch
+{
+	//Fix SSBump causes texture overbright
+	include materials\concrete\concrete_modular_ceiling001a.vmt
+	insert
+	{
+		$color	"0.57735"
+	}
+}

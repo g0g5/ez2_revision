@@ -1,0 +1,8 @@
+"SDK_UnlitGeneric"
+{
+	"$basetexture" "op_effects/revision_vgui_button_idle"
+	"$surfaceprop" "glass"
+	"$additive" "1"
+	"$ignorez"		1
+	"%keywords" "Other-Project"
+}

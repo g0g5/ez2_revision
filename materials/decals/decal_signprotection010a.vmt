@@ -1,0 +1,9 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: DecalBaseTimesLightmapAlphaBlend
+	"$translucent" 1
+	"$basetexture" "decals/decal_signprotection010a"
+	"$decal" 1
+	"$decalscale" 0.125
+	"%keywords" "borealis"
+}

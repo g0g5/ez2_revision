@@ -1,0 +1,54 @@
+criterion "IsBlackOpsAssassin" "classname" "npc_assassin_blackops" required
+
+response "BlackOps_AssassinPain"
+{
+	speak "NPC_Blackops_Assassin.Pain" noscene
+}
+
+rule BlackOps_AssassinPain
+{
+	criteria		IsBlackOpsAssassin ConceptTalkWound PainSoundsAllowed
+	response		BlackOps_AssassinPain
+}
+
+response "BlackOps_AssassinDie"
+{
+	speak "NPC_Blackops_Assassin.Die" noscene
+}
+
+rule BlackOps_AssassinDie
+{
+	criteria		IsBlackOpsAssassin ConceptTalkDie IsNotDissolving DeathSoundsAllowed
+	response		BlackOps_AssassinDie
+}
+
+response "BlackOps_AssassinDissolve"
+{
+	speak "NPC_Blackops_Assassin.Die" noscene
+}
+
+rule BlackOps_AssassinDissolve
+{
+	criteria		IsBlackOpsAssassin ConceptTalkDie IsDissolveDamage DeathSoundsAllowed
+	response		BlackOps_AssassinDissolve
+}
+
+response "BlackOps_AssassinKick"
+{
+	speak "NPC_Blackops_Assassin.Kick"	noscene
+}
+
+rule BlackOps_AssassinKick
+{
+	criteria		IsBlackOpsAssassin ConceptTalkCMBKick
+	response		BlackOps_AssassinKick
+}
+
+//Combine Soldier Response
+
+rule CombineSee_Blackops_Assassin
+{
+	criteria IsCombineS ConceptTalkCmbEnemy IsInASquad
+	enemy npc_assassin required
+	response CombineAlertCitizens
+}

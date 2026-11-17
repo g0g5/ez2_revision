@@ -1,0 +1,32 @@
+* -text
+
+*.bsp binary filter=lfs
+*.vtf binary filter=lfs
+
+*.vmf binary
+*.vmt binary
+*.ain binary
+*.vpk binary
+*.vcs binary
+*.pcf binary
+
+*.mdl binary
+*.vvd binary
+*.vtx binary
+*.phy binary
+*.ani binary
+
+*.wav binary
+*.mp3 binary
+*.bmp binary
+*.tga binary
+*.png binary
+*.jpg binary
+*.xcf binary
+*.raw binary
+resource/closecaption_*.dat binary
+
+*.dll binary
+*.pdb binary
+*.exe binary
+*.lib binary

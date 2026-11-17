@@ -1,0 +1,13 @@
+SDK_LightmappedGeneric
+{
+	
+	"$basetexture" "Metal/metalfloor006a_old"
+	"$bumpmap" "Metal/metalfloor006a_old_normal"
+	"$surfaceprop" "metal"
+	"%keywords" "borealis,kraken"
+
+	"$detail" "detail\metal_detail_01"
+	"$detailscale" "4.283"
+	"$detailblendfactor" .8
+	"$detailblendmode" "0"
+}

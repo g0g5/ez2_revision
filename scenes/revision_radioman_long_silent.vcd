@@ -1,0 +1,64 @@
+// Choreo version 1
+actor "radioman"
+{
+  channel "chan"
+  {
+    event speak "revision.radioman.long_silent_01"
+    {
+      time 1.086666 5.766666
+      param "revision.radioman.long_silent_01"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "revision.radioman.long_silent_02"
+    {
+      time 6.000000 14.200000
+      param "revision.radioman.long_silent_02"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "revision.radioman.long_silent_03"
+    {
+      time 14.500001 17.720001
+      param "revision.radioman.long_silent_03"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    //event generic "AI INPUT RESET_RADIOBOX"
+    //{
+    //  time 18.024075 18.524075
+    //  param "AI_INPUT"
+    //  param2 "radiobox_relay_reset:Trigger"
+    //}
+  }
+}
+
+actor "noisy"
+{
+  channel "chan2"
+  {
+    event speak "novaprospekt.radiostatic_1"
+    {
+      time -0.006667 1.201088
+      param "novaprospekt.radiostatic_1"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+}
+
+scalesettings
+{
+  "CChoreoView" "40"
+  "RampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "SceneRampTool" "100"
+}
+fps 60
+snap off
+ignorePhonemes off

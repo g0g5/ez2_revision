@@ -1,0 +1,14 @@
+SDK_VertexLitGeneric
+{
+	$basetexture "models/small_props/tarp/cloth_tarp_a_basecolor"
+	//$bumpmap "models/small_props/tarp/cloth_tarp_a_normal"
+
+	$detail "models/small_props/tarp/cloth_tarp_detail_color"
+	$detailscale 8
+	$detailblendfactor 0.6
+
+	$nocull 1
+
+	//$tintmasktexture "models/small_props/tarp/cloth_tarp_a_tintmask"
+	$blendtintbybasealpha	1
+}

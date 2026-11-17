@@ -1,0 +1,9 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture"		"Building_Template/Building_Template010h"
+	"$detail"		"detail\plaster_detail_01"
+	"$detailscale"		"8.283000"
+	"$detailblendfactor"		"1.200000"
+	"$detailblendmode"		"0"
+	"$model"		"1"
+}

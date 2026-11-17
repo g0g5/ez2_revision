@@ -1,0 +1,11 @@
+SDK_LightmappedGeneric
+{
+    "$basetexture" "concrete/concretewall065c_as"
+    "$surfaceprop" "concrete"
+    "$bumpmap" "concrete/concretewall065c_as_normal"
+
+        "$detail" "detail\bm_concrete_detail_01"
+	"$detailscale" "6.283"
+	"$detailblendfactor" .8
+	"$detailblendmode" 0
+}

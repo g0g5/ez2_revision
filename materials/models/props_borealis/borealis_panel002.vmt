@@ -1,0 +1,9 @@
+
+SDK_VertexLitGeneric
+{
+	"$basetexture" "Models/props_borealis/borealis_panel002"
+	"$surfaceprop" "metal"
+	"$nocull" 1
+}
+
+

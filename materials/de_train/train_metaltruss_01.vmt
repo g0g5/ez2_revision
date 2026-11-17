@@ -1,0 +1,6 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"de_train\train_metaltruss_01"
+	"$surfaceprop" "metal"
+
+}

@@ -1,0 +1,7 @@
+SDK_LightmappedGeneric
+{
+"$baseTexture" "overlays/milflr002"
+	"$translucent" "1"
+	"$decal" "1"
+	"$decalscale" "0.250000"
+}

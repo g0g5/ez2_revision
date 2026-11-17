@@ -1,0 +1,20 @@
+SDK_UnlitTwoTexture
+{
+	"$basetexture" "Models/props_combine/masterinterface_disp"
+	"$texture2" "Models/props_combine/masterinterface_disp2"
+	"$surfaceprop" "glass"
+	"$model" 0
+	"Proxies"
+	{
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" 1
+			"texturescrollangle" -90
+		}
+	}
+
+
+}
+

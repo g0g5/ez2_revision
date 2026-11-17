@@ -1,0 +1,13 @@
+"SDK_LightmappedGeneric"
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "Concrete/concretewall002c"
+	"$surfaceprop" "concrete"
+	
+	"$reflectivity"	"{0.424 0.463 0.608}"
+	"$detail" "concrete/concretewall076a"
+	"$detailscale" "1"
+	"$detailblendfactor" 1
+	"$detailblendmode" 0
+	"%keywords" "c17sewers,wasteland"
+}

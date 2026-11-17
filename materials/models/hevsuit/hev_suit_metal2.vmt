@@ -1,0 +1,35 @@
+"SDK_VertexLitGeneric"
+{
+	"$baseTexture" "models\hevsuit\hev_suit_2"
+	"$bumpmap" "models\hevsuit\hev_suit_normals"
+	"$surfaceprop" "metal"
+
+	"$nodecal" "1"
+//	"$halflambert" 1
+	"$multipass" 0
+
+                "$detail"     "detail\bm_metal_detail_01" 
+                "$detailscale" 8
+                "$detailblendfactor" 0.5
+                "$detailblendmode" 0
+
+	"$selfillum" "1"
+	"$selfillumtint" "[2 2 2]"
+	"$selfillummask"  "models\hevsuit\hev_suit_SI"
+
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" "0"
+//	"$normalmapalphaenvmapmask" 1
+
+	"$envmaptint" "[.23 .23 .23]"
+
+	"$phong" "1"
+//	"$phongexponent" 33
+	"$phongexponenttexture" "models\hevsuit\hev_suit_exponent"
+	"$phongboost"	"3"
+	"$phongfresnelranges"	"[0.05 0.5 1]"
+
+	"$rimlight" "1"
+	"$rimlightexponent" "25"
+	"$rimlightboost" "0.5"
+}

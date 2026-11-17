@@ -1,0 +1,8 @@
+SDK_LightmappedGeneric
+{
+	$alphatest  1
+	$basetexture "Decals/decalmetalhatch009a"
+	$decal 1
+	$decalscale 0.25
+	"%keywords" "airexchange,borealis"
+}

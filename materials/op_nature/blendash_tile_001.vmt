@@ -1,0 +1,17 @@
+SDK_WorldVertexTransition
+{
+	"$basetexture" "tile/observation_tilefloor001a"
+	"$basetexture2" "nature/dirtfloor005b"
+	"$surfaceprop" "tile"
+	"$surfaceprop2" "dirt"
+
+	"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+	"$bumpmap2" "dev/flat_normal"
+	"$ssbump"	1
+	//Fix SSBump causes texture overbright
+	"$color"	"0.57735"
+	//"$blendmodulatetexture" "op_nature/blend_concrete_001"
+	"$blendmodulatetexture" "nature/blendtexture01"
+}
+
+

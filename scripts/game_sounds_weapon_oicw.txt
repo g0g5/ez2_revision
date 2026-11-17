@@ -1,0 +1,116 @@
+"Weapon_OICW.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"			"97,102"
+
+	"rndwave"
+	{
+		"wave"		"weapons\akilo47\ak47-1.wav"
+		"wave"		"weapons\akilo47\ak47-2.wav"
+		"wave"		"weapons\akilo47\ak47-3.wav"
+		"wave"		"weapons\akilo47\ak47-4.wav"
+		"wave"		"weapons\akilo47\ak47-5.wav"
+		"wave"		"weapons\akilo47\ak47-6.wav"
+	}
+}
+
+"Weapon_OICW.NPC_Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"ATTN_NORM"
+	"pitch"		"PITCH_NORM"
+
+	"wave"		"weapons\akilo47\ak47-npc.wav"
+
+}
+
+"Akilo47.Draw"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"			"PITCH_NORM"
+
+	"wave"			"weapons\akilo47\wfoly_ar_akilo47_raise_first.wav"
+	
+}
+
+"Akilo47.EmptyReload"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"			"PITCH_NORM"
+
+	"wave"			"weapons\akilo47\AK-47_reload_empty.wav"
+	
+}
+
+"Weapon_OICW.NPC_Reload"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"			"PITCH_NORM"
+
+	"wave"			"weapons\akilo47\AK-47_reload_npc.wav"
+	
+}
+
+"Akilo47.Inspect1"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"			"PITCH_NORM"
+
+	"wave"			"weapons\akilo47\wfoly_ar_ak47_inspect_01.wav"
+	
+}
+
+"Akilo47.Inspect2"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"			"PITCH_NORM"
+
+	"wave"			"weapons\akilo47\wfoly_ar_ak47_inspect_02.wav"
+	
+}
+
+"Akilo47.Inspect3"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"			"PITCH_NORM"
+
+	"wave"			"weapons\akilo47\wfoly_ar_ak47_inspect_03.wav"
+	
+}
+
+"Akilo47.Inspect4"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"			"PITCH_NORM"
+
+	"wave"			"weapons\akilo47\wfoly_ar_ak47_inspect_04.wav"
+	
+}
+
+"Akilo47.Inspect5"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"			"PITCH_NORM"
+
+	"wave"			"weapons\akilo47\wfoly_ar_ak47_inspect_05.wav"
+	
+}

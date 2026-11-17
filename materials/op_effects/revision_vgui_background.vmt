@@ -1,0 +1,20 @@
+"SDK_UnlitTwoTexture"
+{
+	"$basetexture" "op_effects/revision_vgui_background"
+	"$texture2" "dev/dev_scanline"
+	"$surfaceprop" "glass"
+	"$additive" "1"
+	"$ignorez"		1
+	"%keywords" "Other-Project"
+
+	"Proxies"
+	{
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" .10
+			"texturescrollangle" 270
+		}
+	}
+}

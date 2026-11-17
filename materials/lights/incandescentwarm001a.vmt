@@ -1,0 +1,7 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmapSelfIllum
+	"$basetexture" "Lights/incandescentwarm001a"
+	"$selfillum" 1
+	"$surfaceprop" "glass"
+}

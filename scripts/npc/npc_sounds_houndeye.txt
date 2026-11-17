@@ -1,0 +1,182 @@
+"NPC_Houndeye.Idle"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_idle1.wav"
+        "wave"  "houndeye/he_idle2.wav"
+        "wave"  "houndeye/he_idle3.wav"
+        "wave"  "houndeye/he_idle4.wav"
+    }
+}
+
+"NPC_Houndeye.Alert"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_alert1.wav"
+        "wave"  "houndeye/he_alert2.wav"
+        "wave"  "houndeye/he_alert3.wav"
+    }
+}
+
+"NPC_Houndeye.Die"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_die1.wav"
+        "wave"  "houndeye/he_die2.wav"
+        "wave"  "houndeye/he_die3.wav"
+    }
+}
+
+"NPC_Houndeye.Pain"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_pain1.wav"
+        "wave"  "houndeye/he_pain2.wav"
+        "wave"  "houndeye/he_pain3.wav"
+        "wave"  "houndeye/he_pain4.wav"
+        "wave"  "houndeye/he_pain5.wav"
+    }
+}
+
+"NPC_Houndeye.WarmUp"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_attack1.wav"
+        "wave"  "houndeye/he_attack2.wav"
+        "wave"  "houndeye/he_attack3.wav"
+    }
+}
+
+"NPC_Houndeye.SonicAttack"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_blast1.wav"
+        "wave"  "houndeye/he_blast2.wav"
+        "wave"  "houndeye/he_blast3.wav"
+    }
+}
+
+"NPC_Houndeye.Anger1"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_hunt1.wav"
+        "wave"  "houndeye/he_hunt2.wav"
+        "wave"  "houndeye/he_hunt3.wav"
+        "wave"  "houndeye/he_hunt4.wav"
+    }
+}
+//Why there's another angry soundscript specificed in code?
+"NPC_Houndeye.Anger2"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_hunt1.wav"
+        "wave"  "houndeye/he_hunt2.wav"
+        "wave"  "houndeye/he_hunt3.wav"
+        "wave"  "houndeye/he_hunt4.wav"
+    }
+}
+//I don't think we have suitable sounds for it, so I just use idle sounds as placeholder
+"NPC_Houndeye.Retreat"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_idle1.wav"
+        "wave"  "houndeye/he_idle2.wav"
+        "wave"  "houndeye/he_idle3.wav"
+        "wave"  "houndeye/he_idle4.wav"
+    }
+}
+
+"NPC_Houndeye.GroupAttack"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_blast1.wav"
+        "wave"  "houndeye/he_blast2.wav"
+        "wave"  "houndeye/he_blast3.wav"
+    }
+}
+
+"NPC_Houndeye.GroupFollow"
+{
+    "channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"100"
+
+	"soundlevel"	"SNDLVL_NORM"
+
+	"rndwave"
+    {
+        "wave"  "houndeye/he_hunt1.wav"
+        "wave"  "houndeye/he_hunt2.wav"
+        "wave"  "houndeye/he_hunt3.wav"
+        "wave"  "houndeye/he_hunt4.wav"
+    }
+}

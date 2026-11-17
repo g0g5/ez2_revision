@@ -1,0 +1,4 @@
+SDK_VertexLitGeneric
+{
+$baseTexture "models\DeadBodies/DeadBodies_Super"
+}

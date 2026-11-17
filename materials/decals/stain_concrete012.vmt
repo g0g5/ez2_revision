@@ -1,0 +1,5 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture" "decals/stain_concrete012"
+	"$translucent" 1
+}

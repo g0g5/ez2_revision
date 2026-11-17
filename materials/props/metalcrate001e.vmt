@@ -1,0 +1,6 @@
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"Props/metalcrate001e"
+	"$bumpmap"		"Props/metalcrate001e_norm"
+	"$surfaceprop"	"metalpanel"
+}

@@ -1,0 +1,5 @@
+SDK_LightmappedGeneric
+{
+	$basetexture 			Props/metalpanel001a
+	$surfaceprop 			metal
+}

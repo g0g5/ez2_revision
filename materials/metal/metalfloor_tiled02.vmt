@@ -1,0 +1,11 @@
+SDK_LightmappedGeneric
+{
+	$basetexture Metal/metalfloor_tiled02
+	$bumpmap Metal/metalfloor003a_normal
+	$envmap env_cubemap
+	$envmapcontrast 0.5
+	$envmapsaturation 0.7
+	$envmaptint "[.2 .2 .2]"
+	$fresnelreflection .6
+	$surfaceprop metal
+}

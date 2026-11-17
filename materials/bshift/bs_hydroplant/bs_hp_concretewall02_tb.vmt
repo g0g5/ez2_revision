@@ -1,0 +1,22 @@
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "bshift\bs_hydroplant\bs_hp_concretewall02_tb"
+	"$bumpmap" "bshift\bs_hydroplant\bs_hp_concretewall02_tb_n"
+	"$surfaceprop"  "concrete"
+
+	$basetexturetransform "center 1 1 scale 2 2 rotate 0 translate .50 0"
+	$bumptransform  "center 1 1 scale 2 2 rotate 0 translate .50 0"
+
+	"$envmap" "env_cubemap"
+       	 "$normalmapalphaenvmapmask" 1   	
+		 "envmapcontrast" .4
+	"$envmapsaturation" .1
+	"$envmaptint" "[.1 .1 .1]"
+
+        	"$detail" "detail\bm_concrete_detail_05"
+	"$detailscale" "8.2"
+	"$detailblendfactor" "0.85"
+	"$detailblendmode" "0"
+	
+	"%keywords" "bshift"
+}

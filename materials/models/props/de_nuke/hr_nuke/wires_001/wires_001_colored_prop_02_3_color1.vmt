@@ -1,0 +1,7 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture" "models/props/de_nuke/hr_nuke/wires_001/wires_001"
+	"$blendtintbybasealpha" "1"
+	"$surfaceprop"          "metal"
+
+	"$color2" "{250 235 0}"}

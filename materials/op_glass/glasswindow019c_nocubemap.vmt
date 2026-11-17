@@ -1,0 +1,8 @@
+patch
+{
+	include	materials/glass/glasswindow019c_old.vmt
+	insert
+	{
+		$envmap	""
+	}
+}

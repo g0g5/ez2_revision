@@ -1,0 +1,9 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: DecalBaseTimesLightmapAlphaBlend
+	"$basetexture" "decals/Decalsignthink001a"
+	"$translucent" 1
+	"$decal" 1
+	"$decalscale" 0.25
+	"%keywords" "c17downtown"
+}

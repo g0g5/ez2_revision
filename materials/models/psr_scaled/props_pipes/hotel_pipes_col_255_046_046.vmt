@@ -1,0 +1,8 @@
+Patch
+	{
+	include materials/models/props_pipes/hotel_pipes.vmt
+	"insert"
+		{
+		"$color2" "{255 46 46}"
+		}
+	}

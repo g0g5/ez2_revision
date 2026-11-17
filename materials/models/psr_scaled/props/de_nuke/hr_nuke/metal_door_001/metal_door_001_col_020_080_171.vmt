@@ -1,0 +1,8 @@
+Patch
+	{
+	include materials/models/props/de_nuke/hr_nuke/metal_door_001/metal_door_001.vmt
+	"insert"
+		{
+		"$color2" "{20 80 171}"
+		}
+	}

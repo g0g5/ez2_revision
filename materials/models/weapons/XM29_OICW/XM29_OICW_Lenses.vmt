@@ -1,0 +1,29 @@
+"VertexlitGeneric"
+{
+	"$basetexture" 		"models/weapons/XM29_OICW/XM29_OICW_D"
+	"$bumpmap" 		"models/weapons/XM29_OICW/XM29_OICW_N"
+	"$envmapmask" 		"models/weapons/XM29_OICW/XM29_OICW_N"
+	"$phongexponenttexture" 	"models/weapons/XM29_OICW/XM29_OICW_S"
+	"$selfillummask" 		"models/weapons/XM29_OICW/XM29_OICW_E"
+	
+	"$normalmapalphaenvmapmask"     	 "1" 
+	"$envmap"			"env_cubemap"
+	"$envmaptint"			"[0 0.5 0]"
+	"$envmapfresnel"			"1"
+
+	"$phong" 			"1"
+	"$phongboost"			"1"
+	"$phongexponent"			"100"
+	"$phongtint"			"[0 1 0]"
+	"$phongfresnelranges"		"[1 2 3]"
+	"$phongalbedotint" 			"1"
+
+	"$halflambert" 			"1"
+	"$selfillum" 			"1"
+	"$model"				"1"
+
+	"$rimlight"			"1"
+	"$rimlightexponent"			"50"	
+	"$rimlightboost"			"2.5" 
+	"$rimmask"			"1"
+}

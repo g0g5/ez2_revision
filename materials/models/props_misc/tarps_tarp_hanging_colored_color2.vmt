@@ -1,0 +1,8 @@
+patch
+{
+	include	materials\models\props_misc\tarps.vmt
+	insert
+	{
+		"$color2" "{211 123 70}"
+	}
+}

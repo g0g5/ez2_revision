@@ -1,0 +1,5 @@
+SDK_VertexLitGeneric
+{
+	$basetexture models/props_lighting/light_bell04_on
+	$selfillum 1
+}

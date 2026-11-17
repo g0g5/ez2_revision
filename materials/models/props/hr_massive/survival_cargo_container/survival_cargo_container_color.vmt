@@ -1,0 +1,8 @@
+SDK_VertexLitGeneric
+{
+	"$basetexture" "models\props\hr_massive\survival_cargo_container\survival_cargo_container_color"
+	"$blendtintbybasealpha"	1
+	//"$tintmasktexture"	"models\props\hr_massive\survival_cargo_container\survival_cargo_container_tint"
+
+
+}

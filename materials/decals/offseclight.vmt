@@ -1,0 +1,8 @@
+SDK_UnlitGeneric
+{
+	"$basetexture"	"decals\offseclight"
+	"$additive" "1"
+	"$decal" "1"
+	"$decalscale" "0.250"
+//	"$color"	" {0 125 255} "
+}

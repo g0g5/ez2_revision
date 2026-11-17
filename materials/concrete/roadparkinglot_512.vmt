@@ -1,0 +1,5 @@
+SDK_LightmappedGeneric
+{
+	$baseTexture "concrete/roadparkinglot_512"
+	$surfaceprop asphalt
+}

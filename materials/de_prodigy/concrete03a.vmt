@@ -1,0 +1,11 @@
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "de_prodigy/concrete03a"
+	"$surfaceprop" "concrete"
+	"%keywords" "cstrike" 
+
+	"$detail" "detail\noise_detail_01"
+	"$detailscale" "7.345"
+	"$detailblendfactor" .6
+	"$detailblendmode" 0
+}

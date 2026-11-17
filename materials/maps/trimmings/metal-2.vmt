@@ -1,0 +1,6 @@
+lightmappedgeneric
+{
+ $baseTexture "maps\trimmings/metal-2"
+ $bumpmap "maps\trimmings/metal-2_normal"
+ $surfaceprop metal
+}

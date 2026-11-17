@@ -1,0 +1,17 @@
+SDK_VertexLitGeneric
+{
+	"$baseTexture" 	"Models/props_institutes/health_charger_sys"
+        "$bumpmap"     "models\props_institutes\health_charger3_n"
+	"$phong"				"1"
+	"$phongboost"			".316"
+	"$phongexponent"		"6"
+	"$lightwarptexture"		"models\props_institutes\warp"
+	"$phongtint"			"[.85 .85 1]"
+	"$phongfresnelranges"	"[.2 .5 5]"
+	"$ambientocclusion"		"1"
+	"$halflambert" 1
+	"$rimlight" "1"				
+	"$rimlightexponent" "180"             
+	"$rimlightboost" ".1"	
+	"$selfillum" 1
+}
