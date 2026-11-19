@@ -1,7 +1,7 @@
 * -text
 
-*.bsp binary filter=lfs
-*.vtf binary filter=lfs
+*.bsp binary
+*.vtf binary
 
 *.vmf binary
 *.vmt binary
