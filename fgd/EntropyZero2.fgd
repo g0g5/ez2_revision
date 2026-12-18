@@ -1405,7 +1405,7 @@
 		1 : "1"
 		2 : "2"
 	]
-	maxactivemanhacks(integer) : "Maximum number of active Manhacks" : "1": "By default, Combine will not deploy manhacks unless previous one is dead. this Kv defined how many active manhacks this NPC could have."
+	maxactivemanhacks(integer) : "Maximum number of active Manhacks" : 1 : "By default, Combine will not deploy manhacks unless previous one is dead. this Kv defined how many active manhacks this NPC could have."
 
 	UnderthrowGrenades(choices) : "Underthrow Grenades" : "0" : "If enabled, this soldier will 'underthrow' their grenades with ACT_SPECIAL_ATTACK1, which looks a lot more like the HL1 grunt animation. This includes grenades thrown during regular behavior and grenades forced with ThrowGrenadeAtTarget." =
 	[
@@ -2127,6 +2127,7 @@
 	line(192 192 192, targetname, npctemplate5)
 	line(192 192 192, targetname, npctemplate6)
 = npc_combinedropship : "Combine Dropship"
+[
 	spawnflags(Flags) =
 	[
 		32768 : "[32768] Wait for input before dropoff (Waits for the StopWaitingForDropoff input before releasing cargo)" : 0
@@ -2226,7 +2227,6 @@
 		4194304 : "[4194304] Aim at enemies even when gun is off" : 0
 	]
 
-	InitialSpeed(float) : "Initial Speed" : "0"
 	GracePeriod(float) : "Grace Period" : "2.0" : "Time in seconds the helicopter has to see the player before it starts shooting"
 	PatrolSpeed(float) : "Patrol Speed" : "0" : "Speed at which the helicopter moves if it has no enemy."
 	

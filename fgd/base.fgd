@@ -8661,11 +8661,6 @@
 [
 ]
 
-@SolidClass base(func_detail) color(0 180 0) = func_detail_illusionary : 
-	"Similar to func_detail, but non-solid."
-[
-]
-
 @SolidClass = func_nobevel :
 	"Defines a region to not bevel collision, to reduce brushsides count. Only should be used in areas where players can't touch the brush"
 [
@@ -8676,7 +8671,16 @@
 	"is not clipped to detail brushes, so if you have a small detail clump attached to a wall, the wall won't be cut up by the detail brush."+
 	"func_detail is great for high-frequency brush geometry that's visual detail only. It is also ideal for reducing map VIS time."
 [
-	vbsp_nobevel(boolean) : "(VBSP++) No Bevel" : "0" : "If set, bevel faces aren't emitted on angled geometry. This reduces brushsides at the cost of less accurate collision on corners."
+	vbsp_nobevel(choices) : "(VBSP++) No Bevel" : 0 : "If set, bevel faces aren't emitted on angled geometry. This reduces brushsides at the cost of less accurate collision on corners." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+]
+
+@SolidClass base(func_detail) color(0 180 0) = func_detail_illusionary :
+	"Similar to func_detail, but non-solid."
+[
 ]
 
 @SolidClass color(180 180 0) = func_viscluster : 
