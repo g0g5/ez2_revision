@@ -2,10 +2,10 @@ SDK_VertexLitGeneric
 {
 	"$basetexture"            "models/props/de_nuke/hr_nuke/airduct_hvac_001/airduct_hvac_001"
 	"$basealphaenvmapmask"    "1"
-	"$envmap"	"env_cubemap"
-	//"$envmap"                 "models/props/de_nuke/hr_nuke/airduct_hvac_001/airduct_hvac_001_cube"
+	//"$envmap"	"env_cubemap"
+	"$envmap"                 "models/props/de_nuke/hr_nuke/airduct_hvac_001/airduct_hvac_001_cube"
 	"$envmaplightscale"       "1"
-	"$envmaplightscaleminmax" "[0 1.25]"
+	//"$envmaplightscaleminmax" "[0 1.25]"
 	"$envmaptint"	"[.6 .6 .6]"
 	"$envmapcontrast"         "0.25"
 	"$surfaceprop"            "metal"

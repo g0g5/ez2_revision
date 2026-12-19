@@ -12,5 +12,5 @@ SDK_LightmappedGeneric
 	$ssbump	1
 
 	//Fix SSBump causes texture overbright
-	"$color"	"0.57735"
+	"$ssbumpmathfix" "1"
 }

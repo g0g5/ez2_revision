@@ -9,9 +9,14 @@ SDK_WorldVertexTransition
 	"$bumpmap2" "dev/flat_normal"
 	"$ssbump"	1
 	//Fix SSBump causes texture overbright
-	"$color"	"0.57735"
-	//"$blendmodulatetexture" "op_nature/blend_concrete_001"
+	"$ssbumpmathfix" "1"
 	"$blendmodulatetexture" "nature/blendtexture01"
+	
+	"$envmap"  "env_cubemap"
+	"$envmaplightscale"	1
+	"$normalmapalphaenvmapmask" 1
+	//"$envmaptint" "[ .25 .25 .25 ]"
+	"$basetexture2noenvmap"	1	
 }
 
 

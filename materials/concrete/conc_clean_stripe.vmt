@@ -5,7 +5,7 @@ $Surfaceprop concrete
 $ssbump 1
 $bumpmap "Concrete/conc_clean_height-ssbump"
 //Fix SSBump causes texture overbright
-$color	"0.57735"
+"$ssbumpmathfix" "1"
 
 	"$detail" "detail\noise_detail_01"
 	"$detailscale" "7.740"

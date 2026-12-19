@@ -5,7 +5,7 @@ $surfaceprop wood
 "%tooltexture" "wood/mainstreet_woodsiding05a_tooltexture"
 $bumpmap "wood/ranchhouse_woodsiding05_height-ssbump"
 $ssbump 1
-$color	0.57735
+"$ssbumpmathfix" "1"
 
 
 }

@@ -1,4 +1,4 @@
-SDK_LightmappedGeneric
+LUX_LightmappedGeneric
 {
 	"$baseTexture" "Tile/observation_tilefloor001a"	
 	"$surfaceprop" "tile"
@@ -8,5 +8,5 @@ SDK_LightmappedGeneric
 	"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
 	"$ssbump" "1"
 	//Fix SSBump causes texture overbright
-	"$color"	"0.57735"
+	"$ssbumpmathfix" "1"
 }

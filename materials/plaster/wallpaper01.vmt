@@ -8,6 +8,6 @@ $envmap env_cubemap
 $normalmapalphaenvmapmask 1
 $envmaptint "[ .03 .03 .03 ]"
 //Fix SSBump causes overbright
-$color	"0.57735"
+"$ssbumpmathfix" "1"
 
 }

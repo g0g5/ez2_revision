@@ -4,7 +4,7 @@ $baseTexture "concrete/parkingwalla"
 $surfaceprop concrete
 $bumpmap "concrete/parkingwalla_height-ssbump"
 $ssbump 1
-$color	0.57735
+"$ssbumpmathfix" "1"
 $envmap env_cubemap
 $normalmapalphaenvmapmask 1
 $envmaptint "[ .5 .5 .5 ]"

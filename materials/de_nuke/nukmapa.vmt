@@ -4,5 +4,5 @@ SDK_LightmappedGeneric
 	"$envmap" "env_cubemap"
 	"$envmapmask" "de_prodigy\prodmapa_ref"
 	"$surfaceprop" "plastic"
-
+	"$envmaplightscale"	1
 }

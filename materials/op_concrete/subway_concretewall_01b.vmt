@@ -11,5 +11,5 @@ SDK_LightmappedGeneric
 $bumpmap "Concrete/concretewall010a_height-ssbump"
 $ssbump 1
 //Fix SSBump causes texture overbright
-$color	"0.57735"
+"$ssbumpmathfix" "1"
 }

@@ -5,5 +5,5 @@ $surfaceprop plaster
 $bumpmap "plaster/sheetrockdepth01-ssbump"
 $ssbump 1
 //Fix SSBump causes overbright
-$color	"0.57735"
+"$ssbumpmathfix" "1"
 }

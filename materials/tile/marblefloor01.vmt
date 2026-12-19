@@ -1,9 +1,10 @@
-"lightmappedGeneric"
+"lux_lightmappedGeneric"
 {
 	"$baseTexture" "tile/marblefloor01"
 	"$surfaceprop" "rock"
  	"$envmap" "env_cubemap"
 	"$envmapcontrast" "1"
 	"$envmapmask" "tile/marblefloor01_spec"
+	"$envmaplightscale"	1
 	"%keywords" "dod" 
 }

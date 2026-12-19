@@ -5,7 +5,8 @@ SDK_VertexLitGeneric
 	"$selfillum" 1
 	"$bumpmap" "models\props_am\am_server_nm"
 	"$normalmapalphaenvmapmask" 1
-"$phong" "1"
+	"$envmaplightscale"	1
+	"$phong" "1"
 	"$phongexponent" "7"
 	"$phongboost"	"1"
 	  $phongfresnelranges "[.4 .8 30]"

@@ -4,5 +4,5 @@ $baseTexture "tile/ceilingtileb"
 $bumpmap "tile\ceilingtileb_height-ssbump"
 $ssbump 1
 //Fix $ssbump causes texture overbright
-$color	"0.57735"
+"$ssbumpmathfix" "1"
 }

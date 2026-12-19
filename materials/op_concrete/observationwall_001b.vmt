@@ -13,8 +13,8 @@
 
 	"$bumpmap" "concrete/observationwall_001b_height-ssbump"
 	"$ssbump" "1"
-	//Fix SSBump causes texture overbright
-	"$color"	"0.57735"
+//Fix SSBump causes ovebright
+"$ssbumpmathfix" "1"
 	
     "$detail" "detail\detail_concrete_03"
 	"$detailscale" "4.25"

@@ -6,7 +6,7 @@ SDK_VertexLitGeneric
 	"$blendtintbybasealpha"   "1"
 	"$envmaplightscale"       "1"
 	"$envmaplightscaleminmax" "[0 2]"
-	"$envmaptint"	"[0.3 0.3 0.3]"
+	//"$envmaptint"	"[0.3 0.3 0.3]"
 	"$envmapsaturation"       ".5"
 	"$surfaceprop"            "metal"
 }

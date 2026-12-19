@@ -1,16 +1,16 @@
-SDK_LightmappedGeneric
+LUX_LightmappedGeneric
 {
 	"$baseTexture" "Tile/observation_tilefloor001a"	
 	"$surfaceprop" "tile"
 	"%keywords" "portal"
 
 	"$envmap"  "env_cubemap"
+	"$envmaplightscale"	1
 	"$normalmapalphaenvmapmask" 1
-	"$envmaptint" "[ .25 .25 .25 ]"
+	//"$envmaptint" "[ .25 .25 .25 ]"
 
-	//"$bumpmap" "tile/observation_tilefloor001a_normal"
 	"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
 	"$ssbump" "1"
 	//Fix SSBump causes texture overbright
-	"$color"	"0.57735"
+	"$ssbumpmathfix" "1"
 }

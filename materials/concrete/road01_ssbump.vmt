@@ -3,7 +3,7 @@ LightmappedGeneric
 $baseTexture "concrete/road01"
 $bumpmap "concrete\pavement_height-ssbump"
 $ssbump 1
-$color	0.57735 
+"$ssbumpmathfix" "1" 
 $detail "detail/bm_concrete_detail_01"
 $detailscale 10
 $detailblendfactor .8

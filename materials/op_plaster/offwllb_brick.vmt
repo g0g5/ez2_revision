@@ -3,7 +3,7 @@ SDK_LightmappedGeneric
 	"$basetexture"	"plaster\offwllb"
 	"$surfaceprop" "plaster"
 	//Fix SSBump causes ovebright
-	"$color"	"0.57735"
+	"$ssbumpmathfix" "1"
 	"$bumpmap" 			"concrete/cinderblockwall01colortint-ssbump"
 	"$ssbump" 			"1"
 

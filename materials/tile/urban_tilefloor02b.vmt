@@ -10,5 +10,5 @@ $envmaptint "[ .02 .02 .02 ]"
 "%keywords" l4d
 
 //Fix SSBump causes texture overbright
-$color	"0.57735"
+"$ssbumpmathfix" "1"
 }

@@ -2,9 +2,9 @@ LightmappedGeneric
 {
 $baseTexture "plaster/urban_plasterwall_05d"
 $surfaceprop plaster
-//$color "[ .75 .75 .75]"
+$color "[ .75 .75 .75]"
 //Fix SSBump causes ovebright
-$color	"0.4330125"
+"$ssbumpmathfix" "1"
 $bumpmap "plaster/urban_plasterwall_height-ssbump"
 $envmap env_cubemap
 $normalmapalphaenvmapmask 1

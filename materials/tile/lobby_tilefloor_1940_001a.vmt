@@ -6,11 +6,12 @@ $surfaceprop tile
 $envmap env_cubemap
 $bumpmap "tile/observation_tilefloor001a-height-ssbump"
 $ssbump 1
-$envmaptint "[.2 .2 .2 ]"
+//$envmaptint "[.2 .2 .2 ]"
+$envmaplightscale	1
 $normalmapalphaenvmapmask 1
 
 "%noportal" 1
 
 //Fix SSBump causes texture overbright
-$color	"0.57735"
+"$ssbumpmathfix" "1"
 }

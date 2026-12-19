@@ -6,7 +6,7 @@ patch
 		$bumpmap	"op_concrete\concretewall010a_height-ssbump"
 		$ssbump		1
 		//Fix SSBump causes texture overbright
-		$color	"0.57735"
+		"$ssbumpmathfix" "1"
 
 		"$detail" "detail\noise_detail_01"
 		"$detailscale" "4.25"

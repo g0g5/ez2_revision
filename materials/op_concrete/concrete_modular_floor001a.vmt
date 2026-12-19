@@ -4,6 +4,11 @@ patch
 	include materials\concrete\concrete_modular_floor001a.vmt
 	insert
 	{
-		$color	"0.57735"
+		"$ssbumpmathfix" "1"
+		
+		"$parallax"        "1"
+		"$heightmap"       "concrete/concretefloor016a_height"
+		"$parallaxdepth"   "0.1"
+		"$parallaxcenter"  "1"
 	}
 }

@@ -4,15 +4,20 @@ SDK_LightmappedGeneric
 	"$surfaceprop" "concrete"
 	"%keywords" "portal"
 	"$envmap" "env_cubemap"
-	
+	"$envmaplightscale"	1
 	"$bumpmap" "concrete/concrete_modular_floor001_height-ssbump"
 	"$ssbump" "1"
 	//Fix SSBump causes texture overbright
-	"$color"	"0.57735"
+	"$ssbumpmathfix" "1"
 	"$normalmapalphaenvmapmask" 1
 
     "$detail" "detail\detail_concrete_02"
 	"$detailscale" "1.5"
 	"$detailblendfactor" .6
 	"$detailblendmode" 0
+	
+	"$parallax"        "1"
+		"$heightmap"       "concrete/concretefloor016a_height"
+		"$parallaxdepth"   "0.1"
+		"$parallaxcenter"  "1"
 }
