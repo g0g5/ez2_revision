@@ -8683,6 +8683,11 @@
 [
 ]
 
+@SolidClass base(func_detail) color(0 180 0) = func_detail_illusionary : 
+	"Similar to func_detail, but non-solid."
+[
+]
+
 @SolidClass color(180 180 0) = func_viscluster : 
 	"Any leaves touching this brush will have their vis merged together into a single cluster.  Use multiple func_viscluster entities to reduce vis time"
 [
@@ -9878,6 +9883,10 @@
 		1 : "Yes"
 	]
 	
+	enablevolumetrics(boolean) : "Enable Volumetrics Light" : 0 : "Enable Volumetrics effect on this entity"
+	volumetricsintensity(float) : "Volumetrics Intensity" : "1" : "Set how strong the volumetrics effect is. i.e 0.5 for a fainter beam or 2 for a stronger one. This leaves the bright patch on the wall alone."
+	volumetricsquality(integer)	: "Volumetrics Quality"	: 32	: "If you can see separate bands, try 64. If several lights slow the game down, try 16. Use whole numbers from 3 to 128."
+	volumetricsfadedistance(integer) : "Volumetrics Fade Distance" : 0 : "Set fade distance of volumetrics effect, 0 disables distance fading. At 1000, the beam starts fading at 800 Hammer units and disappears at 1000."
 	ProjectedTextureVersion(integer)	readonly	: "Projected Texture Version"      : 1  : "(Don't change). Differentiates between projected textures built before/outside of Mapbase and projected textures using new features."
 
 	// Inputs
@@ -9891,6 +9900,7 @@
 	input SpotlightTexture(string)		: "Sets the spotlight texture"
 	input SetSpotlightFrame(string)		: "Sets the spotlight texture frame"
 	input EnableShadows(bool)		: "Set the if shadows are enabled"
+	input EnableVolumetrics(bool)	: "Set status of the volumetrics effect"
 	input LightColor(color255)		: "Change the light color"
 	input LightWorld(integer) : "Sets Light the World." //added by vizzys
 	input SetBrightness(float)		: "Sets brightness."
