@@ -9883,7 +9883,11 @@
 		1 : "Yes"
 	]
 	
-	enablevolumetrics(boolean) : "Enable Volumetrics Light" : 0 : "Enable Volumetrics effect on this entity"
+	enablevolumetrics(Choices) : "Enable Volumetrics Light" : 0 : "Enable Volumetrics effect on this entity" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
 	volumetricsintensity(float) : "Volumetrics Intensity" : "1" : "Set how strong the volumetrics effect is. i.e 0.5 for a fainter beam or 2 for a stronger one. This leaves the bright patch on the wall alone."
 	volumetricsquality(integer)	: "Volumetrics Quality"	: 32	: "If you can see separate bands, try 64. If several lights slow the game down, try 16. Use whole numbers from 3 to 128."
 	volumetricsfadedistance(integer) : "Volumetrics Fade Distance" : 0 : "Set fade distance of volumetrics effect, 0 disables distance fading. At 1000, the beam starts fading at 800 Hammer units and disappears at 1000."
