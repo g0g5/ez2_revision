@@ -1,0 +1,2 @@
+// Mapbase resolves includes from the first directory of the rulescript (maps/).
+#include "../scripts/talker/revision_vox.txt"
