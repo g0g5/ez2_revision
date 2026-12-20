@@ -1,5 +1,3 @@
-#include	"ez2_revision/scripts/soundscape_shared.txt"
-
 "revision_elevator"
 {
 	"playlooping"
@@ -228,7 +226,7 @@
 	//heater
 	"playlooping"
 	{
-		"wave"	"ambient\nuke\vent_03.wav"
+		"wave"	"ambient\nuke\vent_02.wav"
 		"volume"	0.47
 		"pitch"	100
 		"position"	4
