@@ -1,5 +1,3 @@
-#include	"ez2_revision/scripts/soundscape_shared.txt"
-
 "revision_elevator"
 {
 	"playlooping"
