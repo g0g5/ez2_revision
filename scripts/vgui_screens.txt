@@ -44,7 +44,7 @@
 		"pixelswide"	512
 		"pixelshigh"	512
 
-		"resfile"		"maps/ez2_revision/scripts/screens/revision_screen_template.res"
+		"resfile"		"scripts/screens/revision_screen_template.res"
 	}
 	"revision_screen_template2"
 	{
@@ -53,7 +53,7 @@
 		"pixelswide"	512
 		"pixelshigh"	512
 
-		"resfile"		"maps/ez2_revision/scripts/screens/revision_screen_template2.res"
+		"resfile"		"scripts/screens/revision_screen_template2.res"
 	}
 	"revision_screen_chatlog_pg1"
 	{
@@ -62,7 +62,7 @@
 		"pixelswide"	512
 		"pixelshigh"	512
 
-		"resfile"		"maps/ez2_revision/scripts/screens/revision_screen_chatlog_pg1.res"
+		"resfile"		"scripts/screens/revision_screen_chatlog_pg1.res"
 	}
 	"revision_screen_chatlog_pg2"
 	{
@@ -71,7 +71,7 @@
 		"pixelswide"	512
 		"pixelshigh"	512
 
-		"resfile"		"maps/ez2_revision/scripts/screens/revision_screen_chatlog_pg2.res"
+		"resfile"		"scripts/screens/revision_screen_chatlog_pg2.res"
 	}
 
 	"revision_screen_timeanomaly_pg1"
@@ -81,7 +81,7 @@
 		"pixelswide"	512
 		"pixelshigh"	512
 
-		"resfile"		"maps/ez2_revision/scripts/screens/revision_screen_timeanomaly_pg1.res"
+		"resfile"		"scripts/screens/revision_screen_timeanomaly_pg1.res"
 	}
 
 	"revision_screen_timeanomaly_pg2"
@@ -91,7 +91,7 @@
 		"pixelswide"	512
 		"pixelshigh"	512
 
-		"resfile"		"maps/ez2_revision/scripts/screens/revision_screen_timeanomaly_pg2.res"
+		"resfile"		"scripts/screens/revision_screen_timeanomaly_pg2.res"
 	}
 
 	"revision_screen_assassin_report_pg1"
@@ -101,7 +101,7 @@
 		"pixelswide"	512
 		"pixelshigh"	512
 
-		"resfile"		"maps/ez2_revision/scripts/screens/revision_screen_assassin_report_pg1.res"
+		"resfile"		"scripts/screens/revision_screen_assassin_report_pg1.res"
 	}
 
 	"revision_screen_assassin_report_pg2"
@@ -111,6 +111,6 @@
 		"pixelswide"	512
 		"pixelshigh"	512
 
-		"resfile"		"maps/ez2_revision/scripts/screens/revision_screen_assassin_report_pg2.res"
+		"resfile"		"scripts/screens/revision_screen_assassin_report_pg2.res"
 	}
 }

@@ -1,35 +1,28 @@
-if (GetMapName() == "ez2_revision_*")
+if (GetMapName().find("ez2_revision_") == 0)
 {
     IncludeScript("ellent/healthvial_backpack_ellent")
 
-Entities.EnableEntityListening()
-//Allow Turrets take damage
-printl("Testing turrets take damage")
-IsTurretTakeDmg <- false
-Convars.RegisterCommand("sk_turret_take_damage", function (param) {
-    if (param == 1)
-    {
-        IsTurretTakeDmg == true
-    }
-    else
-    {
-        return false
-    }
-}, "Allow Turret/Arbeit Turret take generic damage", FCVAR_NONE)
+    Entities.EnableEntityListening()
+    IsTurretTakeDmg <- false
+    Convars.RegisterCommand("sk_turret_take_damage", function(command, value = null) {
+        if (value == "0" || value == "1")
+            IsTurretTakeDmg = (value == "1")
+        else
+            printl(command + " <0|1>")
+    }, "Allow newly spawned floor and Arbeit turrets to take generic damage", FCVAR_NONE)
 
-Hooks.Add(this, "OnEntitySpawned", function (ent) {
-    if (IsTurretTakeDmg == true)
-    {
-        if (ent.GetClassname() == "npc_turret_floor" || ent.GetClassname() == "npc_arbeit_turret_floor")
-        {
+    Hooks.Add(this, "OnEntitySpawned", function(ent) {
+        if (!IsTurretTakeDmg)
+            return
+
+        local classname = ent.GetClassname()
+        if (classname != "npc_turret_floor" && classname != "npc_arbeit_turret_floor")
+            return
+
         ent.SetTakeDamage(DAMAGE_YES)
         local scope = ent.GetOrCreatePrivateScriptScope()
-        scope.OnDeath <- function()
-            {
-                EntFireByHandle( self, "SelfDestruct", "", 0 )
-            }
+        scope.OnDeath <- function(info) {
+            EntFireByHandle(self, "SelfDestruct")
         }
-        return false
-    }
-})
+    }, "revision_turret_damage")
 }

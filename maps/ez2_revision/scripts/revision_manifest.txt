@@ -1,0 +1,5 @@
+// Shipped mapbase_manifest entities and the original VMFs use this path.
+"RevisionManifest"
+{
+    "soundscripts" "scripts/npc/npc_sounds_vox.txt"
+}

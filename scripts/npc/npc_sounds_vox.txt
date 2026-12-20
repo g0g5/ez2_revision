@@ -1,7 +1,8 @@
+// 01a's annoucement_speaker_mic triples the volume sent to annoucement_mimic (0.3 x 3 = 0.9).
 "Vox_c1_generic_01"
 {
     "channel"		"CHAN_VOICE"
-	"volume"		"0.9"
+	"volume"		"0.3"
 	"pitch"			"100"
 
 	"soundlevel"	"SNDLVL_NORM"
@@ -11,7 +12,7 @@
 "Vox_c1_generic_02"
 {
     "channel"		"CHAN_VOICE"
-	"volume"		"0.9"
+	"volume"		"0.3"
 	"pitch"			"100"
 
 	"soundlevel"	"SNDLVL_NORM"
@@ -21,7 +22,7 @@
 "Vox_c1_generic_03"
 {
     "channel"		"CHAN_VOICE"
-	"volume"		"0.9"
+	"volume"		"0.3"
 	"pitch"			"100"
 
 	"soundlevel"	"SNDLVL_NORM"
@@ -31,7 +32,7 @@
 "Vox_c1_generic_04"
 {
     "channel"		"CHAN_VOICE"
-	"volume"		"0.9"
+	"volume"		"0.3"
 	"pitch"			"100"
 
 	"soundlevel"	"SNDLVL_NORM"
@@ -41,7 +42,7 @@
 "Vox_c1_generic_05"
 {
     "channel"		"CHAN_VOICE"
-	"volume"		"0.9"
+	"volume"		"0.3"
 	"pitch"			"100"
 
 	"soundlevel"	"SNDLVL_NORM"
@@ -51,7 +52,7 @@
 "Vox_c1_generic_06"
 {
     "channel"		"CHAN_VOICE"
-	"volume"		"0.9"
+	"volume"		"0.3"
 	"pitch"			"100"
 
 	"soundlevel"	"SNDLVL_NORM"
@@ -61,7 +62,7 @@
 "Vox_c1_generic_07"
 {
     "channel"		"CHAN_VOICE"
-	"volume"		"0.9"
+	"volume"		"0.3"
 	"pitch"			"100"
 
 	"soundlevel"	"SNDLVL_NORM"
