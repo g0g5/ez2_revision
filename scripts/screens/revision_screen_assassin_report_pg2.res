@@ -110,4 +110,51 @@
 			"color" "255 255 255 255"
 		}
     }
+
+    "PanelButton_01"
+    {
+        "ControlName"	"MaterialButton"
+		"fieldName"		"Button01"
+		"xpos"			"400"
+		"ypos"			"128"
+		"wide"			"80"
+		"tall"			"32"
+		"autoResize"	"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"tabPosition"	"2"
+		"labelText"		"<: Prev"
+		"textAlignment"	"center"
+		"dulltext"		"0"
+		"brighttext"	"0"
+		"Default"		"0"
+		"command"		"PrevLog"
+		"paintborder"	"0"
+
+        "enabledImage"
+		{
+			"material"	"op_effects/revision_vgui_button_idle"
+			"color" "255 255 255 255"
+		}
+
+		"mouseOverImage"
+		{
+			"material"	"op_effects/revision_vgui_button_hover"
+			"color" "255 255 255 255"
+		}
+
+		"pressedImage"
+		{
+			"material"	"op_effects/revision_vgui_button_pressed"
+			"color" "255 255 255 255"
+		}
+
+		"disabledImage"
+		{
+			"material"	"op_effects/revision_vgui_button_idle"
+			"color" "255 255 255 255"
+		}
+    }
+
 }
