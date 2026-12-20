@@ -615,9 +615,9 @@
 
 @BaseClass base(Targetname, Parentname, Angles, RenderFields, DamageFilter, ResponseContext, Shadow, CombatCharacterFields, StudiomodelBase, DisplacementFields) color(0 200 200) = BaseNPC
 [
-	maxUp(float) : "Jump Up Distance Override" : : "Set the distance this npc could jump up. Some NPCs have their own setting so you better know what you're doing."
-	maxDown(float) : "Jump Down Distance Override" : : "Set the distance this npc could jump down. Some NPCs have their own setting so you better know what you're doing."
-	maxDist(float) : "Jump Distance Override" : : "Set the total distance this npc could jump up. Some NPCs have their own setting so you better know what you're doing."
+	JumpUpOverride(float) : "Jump Up Distance Override" : : "Maximum rise in units. Zero or negative values use the NPC default."
+	JumpDownOverride(float) : "Jump Down Distance Override" : : "Maximum drop in units. Zero or negative values use the NPC default."
+	JumpDistOverride(float) : "Jump Distance Override" : : "Maximum straight-line distance from takeoff to landing in units. Zero or negative values use the NPC default."
 	target(target_destination) : "Target Path Corner" : : "If set, the name of a path corner entity that this NPC will walk to, after spawning."
 	squadname(String) : "Squad Name" : : "NPCs that are in the same squad (i.e. have matching squad names) will share information about enemies, take turns attacking and covering each other, etc. Squads work differently from NPC to NPC and some don't support them by default."
 	skin(integer) : "Skin" : 0 : "Some models have multiple versions of their textures, called skins. Set this to a number other than 0 to use that skin instead of the default." //added by vizzys, let us hope it works
