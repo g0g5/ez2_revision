@@ -1,6 +1,26 @@
+// Keep the current session's values separate from any restored savegame.
+local settingsKey = "revision_healthvial_settings"
+SaveTable(settingsKey, {
+	sk_healthvial_backpack = Convars.GetStr("sk_healthvial_backpack"),
+	sk_healthvial_max = Convars.GetStr("sk_healthvial_max"),
+	sk_healthvial = Convars.GetStr("sk_healthvial")
+})
+
+// Mapbase clears worldspawn before it shuts down the server script VM.
+Hooks.Add(this, "OnEntityDeleted", function(ent)
+{
+	if (ent.GetClassname() != "worldspawn")
+		return
+
+	local settings = {}
+	RestoreTable(settingsKey, settings)
+	foreach (name, value in settings)
+		Convars.SetStr(name, value)
+	ClearSavedTable(settingsKey)
+}, "revision_healthvial_restore_settings")
+
 Convars.SetBool("sk_healthvial_backpack", true)
-local healthvial_backpack_num = Convars.SetInt("sk_healthvial_max", 6);
-//Seems like the game
+Convars.SetInt("sk_healthvial_max", 6)
 
 local EnableHealthvial_Backpack = function(ent)
 {
