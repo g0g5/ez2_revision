@@ -350,7 +350,7 @@
 	//vending machine
 	"playlooping"
 	{
-		"wave"	"ambient\machines\electrical_hum_1.wav"
+		"wave"	"ambient\machines\fluorescent_hum_1.wav"
 		"volume"	0.3
 		"attenuation"	"0.6"
 		"position"	1
@@ -374,7 +374,7 @@
 	//heater
 	"playlooping"
 	{
-		"wave"	"ambient\nuke\vent_03.wav"
+		"wave"	"ambient\nuke\vent_02.wav"
 		"volume"	0.47
 		"pitch"	100
 		"position"	4
