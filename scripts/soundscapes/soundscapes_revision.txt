@@ -362,3 +362,634 @@
 	}
 
 }
+//
+//ez2_revision_01
+//
+"revision_port"
+{
+	"dsp"	"19"
+
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"	"100"
+		"wave"	"weather\wind_bass.wav"
+	}
+	"playsoundscape"
+	{
+		"name"	"revision_util_wind"
+		"volume"	"0.8"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"d1_canals.util_birds"
+		"volume"	"0.7"
+	}
+}
+
+"revision_basement"
+{
+	"dsp"	"1"
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior"
+		"volume"	"1"
+		"position"	3
+	}
+	//wall console
+	"playlooping"
+	{
+		"volume"	"0.75"
+		"pitch"	"100"
+		"position"	"0"
+		"attenuation"	"0.5"
+		"wave"	"ambient\levels\canals\manhack_machine_loop1.wav"
+	}
+	//vents
+	"playlooping"
+	{
+		"volume"	"0.5"
+		"pitch"	"100"
+		"position"	"1"
+		"attenuation"	"0.8"
+		"wave"	"ambient\machines\city_ventpump_loop1.wav"
+	}
+	//ac unit
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"	"100"
+		"position"	"2"
+		"soundlevel"	"SNDLVL_65dB"
+		"wave"	"ambient\machines\machine6.wav"
+	}
+}
+
+"revision_generator_room"
+{
+	"dsp"	"1"
+
+	"playlooping"
+	{
+		"volume"	0.7
+		"pitch"		60
+		"soundlevel"	"SNDLVL_50dB"
+		"wave"	"ambient\atmosphere\indoor1.wav"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	"1"
+	}
+	"playlooping"
+	{
+		"volume"	"0.75"
+		"pitch"	"100"
+		"position"	"0"
+		"attenuation"	"1.3"
+		"wave"	"p2\amb_bts_generator_lp_01.wav"
+	}
+	"playlooping"
+	{
+		"volume"	"0.6"
+		"pitch"	"100"
+		"position"	"1"
+		"attenuation"	"0.7"
+		"wave"	"p2\amb_bts_generator_lp_01.wav"
+	}
+	"playlooping"
+	{
+		"volume"	"0.8"
+		"pitch"	"75"
+		"position"	"2"
+		"attenuation"	"0.75"
+		"wave"	"hl1\ambience\computalk2.wav"
+	}
+}
+
+"revision_control_room_surface"
+{
+	"dsp"	"1"
+	"playsoundscape"
+	{
+		"name"	"revision_port"
+		"volume"	"0.4"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_control_room"
+		"volume"	1
+	}
+}
+
+"revision_control_room_interior"
+{
+	"playlooping"
+	{
+		"volume"	0.7
+		"pitch"		100
+		"soundlevel"	"SNDLVL_50dB"
+		"wave"	"ambient\atmosphere\indoor1.wav"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_control_room"
+	}
+}
+//Elevator Arena
+
+"revision_near_elev"
+{
+	"dsp"	"1"
+
+	"playlooping"
+	{
+		"volume"	"0.75"
+		"pitch"	"100"
+		"wave"	"ambient\atmosphere\underground_hall_loop1.wav"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	"1"
+	}
+	"playlooping"
+	{
+		"volume"	"0.75"
+		"pitch"	"100"
+		"position"	"0"
+		"soundlevel"	"SNDLVL_50dB"
+		"wave"	"ambient\creatures\housefly_loop_01.wav"
+	}
+	"playlooping"
+	{
+		"volume"	"0.75"
+		"pitch"	"100"
+		"position"	"1"
+		"soundlevel"	"SNDLVL_40dB"
+		"wave"	"ambient\creatures\housefly_loop_01.wav"
+	}
+}
+//The first assassin arena
+"revision_assassin_arena"
+{
+	"dsp"	"18"
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior"
+		"volume"	"1"
+		"position"	3
+	}
+	"playlooping"
+	{
+		"volume"	"0.6"
+		"pitch"	"100"
+		"position"	"0"
+		"wave"	"ambient\machines\machine6.wav"
+	}
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"	"100"
+		"position"	"1"
+		"attenuation"	"0.75"
+		"wave"	"ambient\objects\machine3.wav"
+	}
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"	"100"
+		"position"	"2"
+		"soundlevel"	"SNDLVL_45dB"
+		"wave"	"ambient\areas\air_exchange\pipe3.wav"
+	}
+}
+// Made with XBLAH's Modding tool.
+// Download it at https://xblah.dev/modding-tool/
+
+"revision_icecave_first"
+{
+	"dsp"	"24"
+
+	"playsoundscape"
+	{
+		"name"	"revision_icecave"
+		"volume"	"1"
+	}
+	//steam pipe
+	"playlooping"
+	{
+		"volume"	"0.75"
+		"pitch"	"100"
+		"position"	"0"
+		"soundlevel"	"SNDLVL_65dB"
+		"wave"	"ambient\gas\steam_loop1.wav"
+	}
+
+	"playlooping"
+	{
+		"volume"	"0.75"
+		"pitch"	"100"
+		"position"	"1"
+		"soundlevel"	"SNDLVL_65dB"
+		"wave"	"ambient\gas\steam_loop1.wav"
+	}
+	//machine
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.8"
+		"pitch"	"100"
+		"position"	"2"
+		"attenuation"	"0.75"
+		"wave"	"hl1\ambience\techamb2.wav"
+	}
+
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.8"
+		"pitch"	"100"
+		"position"	"3"
+		"attenuation"	"0.75"
+		"wave"	"hl1\ambience\computalk2.wav"
+	}
+}
+// Made with XBLAH's Modding tool.
+// Download it at https://xblah.dev/modding-tool/
+
+"revision_timewalker_first_encounter"
+{
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior"
+		"volume"	"1"
+		"position"	1
+	}
+
+	"playlooping"
+	{
+		"volume"	"0.65"
+		"pitch"	"100"
+		"attenuation"	"0.75"
+		"position"	0
+		"wave"	"borealis\small_anomaly_idleloop.wav"
+	}
+}
+
+"revision_piperoom"
+{
+	"dsp"	"9"
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior"
+		"volume"	"0.8"
+		"position"	3
+	}
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"	"100"
+		"position"	"0"
+		"attenuation"	"0.8"
+		"wave"	"ambient\water\drip_loop1.wav"
+	}
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"	"100"
+		"position"	"1"
+		"attenuation"	"0.85"
+		"wave"	"ambient\water\drip_loop1.wav"
+	}
+	"playlooping"
+	{
+		"volume"	"0.8"
+		"pitch"	"100"
+		"position"	"2"
+		"attenuation"	"1.1"
+		"wave"	"ambient\machines\engine1.wav"
+	}
+}
+
+"revision_sewer"
+{
+	"dsp"	"1"
+
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"1"
+		"pitch"	"100"
+		"wave"	"ambient\atmosphere\sewer_air1.wav"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	"0.7"
+	}
+}
+
+"revision_elevator"
+{
+	"playlooping"
+	{
+		"volume"	1
+		"pitch"		"100"
+
+		"wave"	"ambient\atmosphere\tunnel1.wav"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+
+}
+//
+//ez2_revision_01a
+//
+
+"revision_bigpit_vista"
+{
+	"dsp"	"19"
+
+	"playlooping"
+	{
+		"volume"	0.75
+		"pitch"		100
+		"soundlevel"	"SNDLVL_50dB"
+		"wave"	"ambient\atmosphere\pipe1.wav"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	0.6
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_wind_interior"
+		"volume"	0.9
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_scream_far"
+		"volume"	1
+	}
+	// random machines
+	"playlooping"
+	{
+		"wave"	"ambient\areas\borealis\engine1.wav"
+		"position"	0
+		"volume"	0.6
+		"attenuation"	0.78
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\machines\air_conditioner_loop_1.wav"
+		"position"	1
+		"volume"	0.78
+		"attenuation"	0.92
+	}
+
+	// corpse's scream
+	"playlooping"
+	{
+		"wave"	"ambient\levels\citadel\citadel_ambient_scream_loop1.wav"
+		"volume"	"0.88"
+		"attenuation"	"0.85"
+		"position"	2
+	}
+	//pipe
+	"playlooping"
+	{
+		"wave"	"ambient\areas\air_exchange\pipe4.wav"
+		"position"	3
+		"volume"	0.6
+		"attenuation"	0.78
+	}
+
+	//random machine
+	"playlooping"
+	{
+		"volume"	0.3
+		"pitch"	100
+		"wave"	"ambient\levels\canals\manhack_machine_loop1.wav"
+		"position"	4
+	}
+	"playlooping"
+	{
+		"wave"	"ambient\levels\labs\equipment_beep_loop1.wav"
+		"volume"	0.4
+		"pitch"	"87"
+		"position"	5
+	}
+}
+
+"revision_office_first_lobby"
+{
+	"playlooping"
+	{
+		"volume"	"1"
+		"wave"		"ezamb\amb_abstract_air_lp_07.wav"
+		"pitch"		"100"
+		"attenuation"	"0"
+	}
+	//time anomaly
+	"playlooping"
+	{
+		"wave"	"ambient\finale\suspension_anomaly_loop.wav"
+		"pitch"	92
+		"volume"	0.2
+		"position"	0
+	}
+
+	//tv no signal 1
+	"playlooping"
+	{
+		"volume"	"0.5"
+		"pitch"	"80"
+		"position"	"1"
+		"attenuation"	"0.8"
+		"wave"	"ambient\areas\d1_terminal_01\tv_loop1.wav"
+	}
+
+	//tv no signal 2
+	"playlooping"
+	{
+		"volume"	"0.5"
+		"pitch"	"80"
+		"position"	"2"
+		"attenuation"	"0.8"
+		"wave"	"ambient\areas\d1_terminal_01\tv_loop1.wav"
+
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_scream_far"
+		"volume"	1
+	}
+}
+
+"revision_office_hallway"
+{
+	"playlooping"
+	{
+		"volume"	"1"
+		"wave"		"ezamb\amb_abstract_air_lp_07.wav"
+		"pitch"		"100"
+		"attenuation"	"0"
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_util_scream_far"
+		"volume"	1
+	}
+	//tv no signal
+	"playlooping"
+	{
+		"volume"	"0.7"
+		"pitch"	"100"
+		"position"	"0"
+		"attenuation"	"0.8"
+		"wave"	"ambient\areas\d1_terminal_01\tv_loop1.wav"
+	}
+	//vending machine
+	"playlooping"
+	{
+		"wave"	"ambient\machines\electrical_hum_2.wav"
+		"volume"	0.3
+		"attenuation"	"0.6"
+		"position"	1
+		"pitch"	"100"
+	}
+	//random machine
+	"playlooping"
+	{
+		"volume"	0.75
+		"pitch"	100
+		"wave"	"ambient\machines\wall_loop1.wav"
+		"position"	2
+	}
+	"playlooping"
+	{
+		"wave"	"ambient\levels\labs\equipment_beep_loop1.wav"
+		"volume"	0.4
+		"pitch"	"87"
+		"position"	3
+	}
+	//heater
+	"playlooping"
+	{
+		"wave"	"ambient\nuke\vent_03.wav"
+		"volume"	0.47
+		"pitch"	100
+		"position"	4
+		"attenuation"	0.72
+	}
+}
+
+"revision_office_interior"
+{
+	"playlooping"
+	{
+		"volume"	"1"
+		"wave"		"ezamb\amb_abstract_air_lp_08.wav"
+		"pitch"		"100"
+		"attenuation"	"0"
+	}
+
+	//random machine
+	"playlooping"
+	{
+		"volume"	"0.75"
+		"pitch"	"100"
+		"wave"	"ambient\machines\wall_loop1.wav"
+		"position"	"0"
+	}
+
+	"playrandom"
+	{
+
+		"time"		"8,18"
+		"volume"		"0.22,0.3"
+		"pitch"		"80,110"
+		"position"	1
+		"rndwave"
+		{
+
+		"wave"	"ambient/tones/equip2.wav"
+		"wave"	"ambient/tones/equip3.wav"
+		"wave"	"ambient/tones/equip4.wav"
+		"wave"	"ambient/tones/equip5.wav"
+		"wave"	"ambient/tones/equip1.wav"
+		}
+
+	}
+}
+
+"revision_trashdump"
+{
+	"playlooping"
+	{
+		"wave"	"ambient\atmosphere\tunnel1.wav"
+		"volume"	0.7
+	}
+
+	"playsoundscape"
+	{
+		"name"	"revision_interior_shared"
+		"volume"	1
+	}
+	//flies
+	"playlooping"
+	{
+		"wave"	"ambient\creatures\housefly_loop_01.wav"
+		"volume"	0.3
+		"position"	0
+		"attenuation"	0.82
+	}
+
+	"playlooping"
+	{
+		"wave"	"ambient\creatures\housefly_loop_01.wav"
+		"volume"	0.3
+		"position"	1
+		"attenuation"	0.82
+	}
+}
