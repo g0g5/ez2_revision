@@ -1065,8 +1065,23 @@
 
 
 
-@BaseClass base(TalkNPC, PlayerCompanion, RappelNPC, PolicingNPC, SurrenderingNPC) = ArmedCitizen
+@NPCClass base(TalkNPC, PlayerCompanion, RappelNPC, PolicingNPC, SurrenderingNPC) studio() = npc_citizen : "Citizen"
 [
+
+	spawnflags(Flags) =
+	[
+		65536 : "[65536] Follow player on spawn" : 0
+		131072 : "[131072] Medic" : 0
+		262144 : "[262144] Random Head" : 1
+		524288 : "[524288] Ammo Resupplier" : 0
+		1048576 : "[1048576] Not Commandable" : 0
+		//2097152 : "[2097152] Don't use Speech Semaphore - OBSOLETE" : 0
+		4194304 : "[4194304] Random male head" : 0
+		8388608 : "[8388608] Random female head" : 0
+		16777216 : "[16777216] Use RenderBox in ActBusies (Makes collision box as big as the rendering box when in actbusies)" : 0
+		33554432 : "[33554432] Player can +USE and +WALK (Alt + E) to toggle squad (disables automatically joining)" : 0
+	]
+
 	additionalequipment(choices) : "Weapons" : "0" =
 	[
 		"weapon_357" : ".357 Magnum (Revolver)"
@@ -1109,42 +1124,6 @@
 		"weapon_css_usp" : "CS:S USP-45"
 		"weapon_css_xm1014" : "CS:S XM1014"
 		"0"  : "Nothing"
-	]
-]
-
-@NPCClass base(ArmedCitizen) studio() = npc_hevcitizen : "HEV Rebel"
-[
-	model(studio) : "Model" : "models/hevsuit_sci.mdl"
-	AdditionalWeapons(string) : "Holstered weapons" : "" : "Semicolon-separated weapon classnames, e.g. weapon_shotgun;weapon_crossbow;weapon_pistol. The Weapons field sets the gun initially held."
-	AutoSwitchWeapons(choices) : "Select weapons in combat" : 1 : "Choose from carried weapons only. Disable to control weapon changes with map inputs." =
-	[
-		0 : "No"
-		1 : "Yes"
-	]
-	CloseRangeWeapon(string) : "Preferred close-range weapon" : "" : "Optional classname, e.g. weapon_shotgun. Does not grant the weapon."
-	LongRangeWeapon(string) : "Preferred long-range weapon" : "" : "Optional classname, e.g. weapon_crossbow. Does not grant the weapon."
-	HasLongJumpModule(choices) : "Long jump module" : 0 : "Extends horizontal jumps and drops without increasing upward reach. Positive jump overrides still apply." =
-	[
-		0 : "No"
-		1 : "Yes"
-	]
-]
-
-@NPCClass base(ArmedCitizen) studio() = npc_citizen : "Citizen"
-[
-
-	spawnflags(Flags) =
-	[
-		65536 : "[65536] Follow player on spawn" : 0
-		131072 : "[131072] Medic" : 0
-		262144 : "[262144] Random Head" : 1
-		524288 : "[524288] Ammo Resupplier" : 0
-		1048576 : "[1048576] Not Commandable" : 0
-		//2097152 : "[2097152] Don't use Speech Semaphore - OBSOLETE" : 0
-		4194304 : "[4194304] Random male head" : 0
-		8388608 : "[8388608] Random female head" : 0
-		16777216 : "[16777216] Use RenderBox in ActBusies (Makes collision box as big as the rendering box when in actbusies)" : 0
-		33554432 : "[33554432] Player can +USE and +WALK (Alt + E) to toggle squad (disables automatically joining)" : 0
 	]
 
 	ammosupply(choices) : "Ammo to Resupply (if spawnflag set)" : "SMG1" =
@@ -1277,6 +1256,103 @@
 	
 	output OnSurrender(void) : "Fires when citizen surrenders." //added by vizzys
 	output OnStopSurrendering(void) : "Fires when citizen stops surrendering." //added by vizzys
+]
+
+@NPCClass base(npc_citizen) studioprop() = npc_hevcitizen : "HEV Rebel"
+[
+	model(studio) : "Override Model" : "models/hevsuit_sci.mdl"
+	CloseRangeWeapon(choices) : "Weapon for close distance enemy" : "0" =
+	[
+		"weapon_357" : ".357 Magnum (Revolver)"
+		"weapon_ar2" : "AR2 (Pulse Rifle)"
+		"weapon_ar2_proto" : "Prototype AR2"
+		"weapon_arbeit_pistol" : "Arbeit Pistol"
+		"weapon_arbeit_shotgun" : "Arbeit Shotgun"
+		"weapon_citizenpackage" : "Citizen Package (Ration)"
+		"weapon_citizensuitcase" : "Citizen Suitcase"
+		"weapon_crossbow" : "Crossbow"
+		"weapon_crowbar" : "Crowbar"
+		"weapon_flechette_shotgun" : "Flechette Shotgun"
+		"weapon_pistol" : "Pistol"
+		"weapon_pulsepistol" : "Pulse Pistol"
+		"weapon_rpg" : "RPG"
+		"weapon_shotgun" : "Shotgun"
+		"weapon_smg1" : "SMG1"
+		"weapon_smg2" : "MP5K"
+		"weapon_oicw"	:	"XM29 OICW (require custom model)"
+		"weapon_stunstick" : "Stun Stick"
+		"weapon_css_ak47" : "CS:S AK-47"
+		"weapon_css_aug" : "CS:S AUG"
+		"weapon_css_deagle" : "CS:S Desert Eagle"
+		"weapon_css_elite" : "CS:S Dual Berettas"
+		"weapon_css_famas" : "CS:S FAMAS"
+		"weapon_css_fiveseven" : "CS:S Five-SeveN"
+		"weapon_css_galil" : "CS:S Galil"
+		"weapon_css_glock" : "CS:S Glock-18"
+		"weapon_css_m249" : "CS:S M249"
+		"weapon_css_m3" : "CS:S M3"
+		"weapon_css_m4a1" : "CS:S M4A1"
+		"weapon_css_mac10" : "CS:S MAC-10"
+		"weapon_css_mp5navy" : "CS:S MP5"
+		"weapon_css_p228" : "CS:S P228"
+		"weapon_css_p90" : "CS:S P90"
+		"weapon_css_sg552" : "CS:S SG552"
+		"weapon_css_tmp" : "CS:S TMP"
+		"weapon_css_ump45" : "CS:S UMP-45"
+		"weapon_css_usp" : "CS:S USP-45"
+		"weapon_css_xm1014" : "CS:S XM1014"
+		"0" : "Nothing"
+	]
+
+	LongRangeWeapon(choices) : "Weapon for far distance enemy" : "0" =
+	[
+		"weapon_357" : ".357 Magnum (Revolver)"
+		"weapon_ar2" : "AR2 (Pulse Rifle)"
+		"weapon_ar2_proto" : "Prototype AR2"
+		"weapon_arbeit_pistol" : "Arbeit Pistol"
+		"weapon_arbeit_shotgun" : "Arbeit Shotgun"
+		"weapon_citizenpackage" : "Citizen Package (Ration)"
+		"weapon_citizensuitcase" : "Citizen Suitcase"
+		"weapon_crossbow" : "Crossbow"
+		"weapon_crowbar" : "Crowbar"
+		"weapon_flechette_shotgun" : "Flechette Shotgun"
+		"weapon_pistol" : "Pistol"
+		"weapon_pulsepistol" : "Pulse Pistol"
+		"weapon_rpg" : "RPG"
+		"weapon_shotgun" : "Shotgun"
+		"weapon_smg1" : "SMG1"
+		"weapon_smg2" : "MP5K"
+		"weapon_oicw"	:	"XM29 OICW (require custom model)"
+		"weapon_stunstick" : "Stun Stick"
+		"weapon_css_ak47" : "CS:S AK-47"
+		"weapon_css_aug" : "CS:S AUG"
+		"weapon_css_deagle" : "CS:S Desert Eagle"
+		"weapon_css_elite" : "CS:S Dual Berettas"
+		"weapon_css_famas" : "CS:S FAMAS"
+		"weapon_css_fiveseven" : "CS:S Five-SeveN"
+		"weapon_css_galil" : "CS:S Galil"
+		"weapon_css_glock" : "CS:S Glock-18"
+		"weapon_css_m249" : "CS:S M249"
+		"weapon_css_m3" : "CS:S M3"
+		"weapon_css_m4a1" : "CS:S M4A1"
+		"weapon_css_mac10" : "CS:S MAC-10"
+		"weapon_css_mp5navy" : "CS:S MP5"
+		"weapon_css_p228" : "CS:S P228"
+		"weapon_css_p90" : "CS:S P90"
+		"weapon_css_sg552" : "CS:S SG552"
+		"weapon_css_tmp" : "CS:S TMP"
+		"weapon_css_ump45" : "CS:S UMP-45"
+		"weapon_css_usp" : "CS:S USP-45"
+		"weapon_css_xm1014" : "CS:S XM1014"
+		"weapon_css_sg550" : "CS:S SG550"
+		"weapon_css_scout" : "CS:S Scout"
+		"weapon_css_awp" : "CS:S AWP"
+		"weapon_css_g3sg1" : "CS:S G3SG1"
+		"0" : "Nothing"
+	]
+
+	AutoSwitchWeapons(boolean) : "Select weapons in combat" : 1 : "Choose from carried weapons only. Disable to control weapon changes with map inputs." =
+	HasLongJumpModule(boolean) : "Long jump module" : 0 : "Extends horizontal jumps and drops without increasing upward reach. Positive jump overrides still apply." =
 ]
 
 @SolidClass base(Targetname, Parentname, Origin, EnableDisable, Global) = func_commandredirect :
