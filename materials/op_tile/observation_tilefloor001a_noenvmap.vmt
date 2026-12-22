@@ -9,4 +9,9 @@ LUX_LightmappedGeneric
 	"$ssbump" "1"
 	//Fix SSBump causes texture overbright
 	"$ssbumpmathfix" "1"
+	
+		"$parallax"        "1"
+    "$heightmap"       "op_tile/observation_tilefloor001a_height"
+    "$parallaxdepth"   "0.05"
+    "$parallaxcenter"  "0.5"
 }

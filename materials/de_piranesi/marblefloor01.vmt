@@ -12,4 +12,9 @@ SDK_LightmappedGeneric
 	"$detailblendfactor" "0.8"
 	"$detailscale" "8.52"
 	"$detailblendmode" "0"
+	
+	"$parallax"        "1"
+    "$heightmap"       "op_tile/observation_tilefloor001a_height"
+    "$parallaxdepth"   "0.05"
+    "$parallaxcenter"  "0.5"
 }

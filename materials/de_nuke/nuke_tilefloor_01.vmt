@@ -5,4 +5,5 @@ SDK_LightmappedGeneric
 	"$envmap" "env_cubemap"
 	"$envmapmask" "tile\milflr002_ref"
 	"$envmaptint"	"[1.5 1.5 1.5]"
+	"$envmaplightscale"	1
 }

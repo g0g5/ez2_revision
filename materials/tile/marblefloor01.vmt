@@ -1,4 +1,4 @@
-"lux_lightmappedGeneric"
+"sdk_lightmappedGeneric"
 {
 	"$baseTexture" "tile/marblefloor01"
 	"$surfaceprop" "rock"
