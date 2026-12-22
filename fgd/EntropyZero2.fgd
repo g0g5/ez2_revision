@@ -1065,23 +1065,8 @@
 
 
 
-@NPCClass base(TalkNPC, PlayerCompanion, RappelNPC, PolicingNPC, SurrenderingNPC) studio() = npc_citizen : "Citizen"
+@BaseClass base(TalkNPC, PlayerCompanion, RappelNPC, PolicingNPC, SurrenderingNPC) = ArmedCitizen
 [
-
-	spawnflags(Flags) =
-	[
-		65536 : "[65536] Follow player on spawn" : 0
-		131072 : "[131072] Medic" : 0
-		262144 : "[262144] Random Head" : 1
-		524288 : "[524288] Ammo Resupplier" : 0
-		1048576 : "[1048576] Not Commandable" : 0
-		//2097152 : "[2097152] Don't use Speech Semaphore - OBSOLETE" : 0
-		4194304 : "[4194304] Random male head" : 0
-		8388608 : "[8388608] Random female head" : 0
-		16777216 : "[16777216] Use RenderBox in ActBusies (Makes collision box as big as the rendering box when in actbusies)" : 0
-		33554432 : "[33554432] Player can +USE and +WALK (Alt + E) to toggle squad (disables automatically joining)" : 0
-	]
-
 	additionalequipment(choices) : "Weapons" : "0" =
 	[
 		"weapon_357" : ".357 Magnum (Revolver)"
@@ -1124,6 +1109,42 @@
 		"weapon_css_usp" : "CS:S USP-45"
 		"weapon_css_xm1014" : "CS:S XM1014"
 		"0"  : "Nothing"
+	]
+]
+
+@NPCClass base(ArmedCitizen) studio() = npc_hevcitizen : "HEV Rebel"
+[
+	model(studio) : "Model" : "models/hevsuit_sci.mdl"
+	AdditionalWeapons(string) : "Holstered weapons" : "" : "Semicolon-separated weapon classnames, e.g. weapon_shotgun;weapon_crossbow;weapon_pistol. The Weapons field sets the gun initially held."
+	AutoSwitchWeapons(choices) : "Select weapons in combat" : 1 : "Choose from carried weapons only. Disable to control weapon changes with map inputs." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	CloseRangeWeapon(string) : "Preferred close-range weapon" : "" : "Optional classname, e.g. weapon_shotgun. Does not grant the weapon."
+	LongRangeWeapon(string) : "Preferred long-range weapon" : "" : "Optional classname, e.g. weapon_crossbow. Does not grant the weapon."
+	HasLongJumpModule(choices) : "Long jump module" : 0 : "Extends horizontal jumps and drops without increasing upward reach. Positive jump overrides still apply." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+]
+
+@NPCClass base(ArmedCitizen) studio() = npc_citizen : "Citizen"
+[
+
+	spawnflags(Flags) =
+	[
+		65536 : "[65536] Follow player on spawn" : 0
+		131072 : "[131072] Medic" : 0
+		262144 : "[262144] Random Head" : 1
+		524288 : "[524288] Ammo Resupplier" : 0
+		1048576 : "[1048576] Not Commandable" : 0
+		//2097152 : "[2097152] Don't use Speech Semaphore - OBSOLETE" : 0
+		4194304 : "[4194304] Random male head" : 0
+		8388608 : "[8388608] Random female head" : 0
+		16777216 : "[16777216] Use RenderBox in ActBusies (Makes collision box as big as the rendering box when in actbusies)" : 0
+		33554432 : "[33554432] Player can +USE and +WALK (Alt + E) to toggle squad (disables automatically joining)" : 0
 	]
 
 	ammosupply(choices) : "Ammo to Resupply (if spawnflag set)" : "SMG1" =
