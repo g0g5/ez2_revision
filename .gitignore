@@ -14,3 +14,5 @@
 *.log
 *.cache
 *.vmx
+*.dx80.vtx
+*.sw.vtx
