@@ -1118,6 +1118,7 @@
 		"weapon_css_mp5navy" : "CS:S MP5"
 		"weapon_css_p228" : "CS:S P228"
 		"weapon_css_p90" : "CS:S P90"
+		"weapon_css_sg550" : "CS:S SG550"
 		"weapon_css_sg552" : "CS:S SG552"
 		"weapon_css_tmp" : "CS:S TMP"
 		"weapon_css_ump45" : "CS:S UMP-45"
@@ -1304,7 +1305,7 @@
 		"0" : "Nothing"
 	]
 
-	LongRangeWeapon(choices) : "Weapon for far distance enemy" : "0" =
+	LongRangeWeapon(choices) : "Preferred long-range weapon" : "0" : "Defaults to favoring weapon_crossbow and weapon_css_sg550. Does not grant the weapon." =
 	[
 		"weapon_357" : ".357 Magnum (Revolver)"
 		"weapon_ar2" : "AR2 (Pulse Rifle)"
@@ -1351,8 +1352,21 @@
 		"0" : "Nothing"
 	]
 
-	AutoSwitchWeapons(boolean) : "Select weapons in combat" : 1 : "Choose from carried weapons only. Disable to control weapon changes with map inputs." =
-	HasLongJumpModule(boolean) : "Long jump module" : 0 : "Extends horizontal jumps and drops without increasing upward reach. Positive jump overrides still apply." =
+	AutoSwitchWeapons(choices) : "Select weapons in combat" : 1 : "Choose from carried weapons only. Use GiveWeaponHolstered to add spare weapons and ChangeWeapon to switch manually." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	HasLongJumpModule(choices) : "Long jump module" : 0 : "Extends horizontal jumps and drops without increasing upward reach. Positive jump overrides still apply." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+
+	input EnableLongJumpModule(void) : "Enable long jumps for subsequent jump checks."
+	input DisableLongJumpModule(void) : "Restore normal jump limits."
+	input EnableAutoSwitchWeapons(void) : "Let the NPC choose a carried weapon in combat."
+	input DisableAutoSwitchWeapons(void) : "Stop automatic weapon changes after any current switch finishes."
 ]
 
 @SolidClass base(Targetname, Parentname, Origin, EnableDisable, Global) = func_commandredirect :
